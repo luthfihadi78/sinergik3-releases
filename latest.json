@@ -1,11 +1,11 @@
 {
-  "version": "0.112.1",
-  "build": 306,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.112.1-arm64-release.apk",
-  "sha256": "b2b080903e62e06c60ac6694b9fa20eae57d2a64faaa668f5d96b1e0656312b6",
+  "version": "0.113.0",
+  "build": 307,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.113.0-arm64-release.apk",
+  "sha256": "d97d674d9c2262c644ba6ec4771ba6e3d1151e68618c3708c8aeed051c673a0a",
   "size": 50279723,
   "notes": [
-    "Pembaruan SINERGI K3 0.112.1 (build 306). Rincian lengkap ada di menu Riwayat Pembaruan."
+    "Pembaruan SINERGI K3 0.113.0 (build 307). Rincian lengkap ada di menu Riwayat Pembaruan."
   ],
-  "publishedAt": "2026-11-29T07:31:04+00:00"
+  "publishedAt": "2026-11-29T22:37:02+00:00"
 }
