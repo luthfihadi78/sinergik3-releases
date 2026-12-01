@@ -1,14 +1,13 @@
 {
-  "version": "0.119.1",
-  "build": 318,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.1-arm64-release.apk",
-  "sha256": "ebbff360d5d749d340faf03d1c0ae36b78fb339b6fef74a8609cb722f8528aa9",
+  "version": "0.119.2",
+  "build": 319,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.2-arm64-release.apk",
+  "sha256": "451b8fb3d88b41b39f91ef10ad19b386c28cf586eb8a845704461e004f57811b",
   "size": 50279815,
   "notes": [
-    "Kartu tindakan di Beranda kini berdampingan dua kolom.",
-    "Sebelumnya keempat spanduk tindakan bertumpuk selebar layar, satu per satu. Sesudahnya revisi, antrean pemeriksaan, riksa ulang, dan draf mengendap berbagi satu baris dua kolom.",
-    "Sebelumnya dua spanduk yang tampil bersamaan menghabiskan hampir satu layar sebelum ringkasan status terlihat. Sesudahnya donat status dan grafik langsung terlihat tanpa menggulir.",
-    "Spanduk yang tampil sendirian tetap selebar layar, supaya tidak ada setengah kartu yang menggantung di sebelah kiri."
+    "Foto dokumentasi di pratinjau Word kini seukuran foto lainnya.",
+    "Sebelumnya foto yang tinggal sendirian di barisnya tampil hampir selebar halaman. Sesudahnya ukurannya sama dengan foto di baris sebelumnya, karena pratinjau mengikuti lebar tabel yang tertulis di dokumen Word — dokumennya sendiri tidak berubah.",
+    "Dialog Pembaruan Aplikasi kini memuat seluruh butir perubahan rilis, bukan satu kalimat yang menyuruh membuka menu Riwayat Pembaruan."
   ],
-  "publishedAt": "2026-12-01T10:33:59+00:00"
+  "publishedAt": "2026-12-01T10:53:53+00:00"
 }
