@@ -1,13 +1,15 @@
 {
-  "version": "0.119.2",
-  "build": 319,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.2-arm64-release.apk",
-  "sha256": "451b8fb3d88b41b39f91ef10ad19b386c28cf586eb8a845704461e004f57811b",
-  "size": 50279815,
+  "version": "0.119.3",
+  "build": 320,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.3-arm64-release.apk",
+  "sha256": "2c33054f7df4264205de07f47f881419a5dd180760f04a981d0dcd8988303b1c",
+  "size": 50279811,
   "notes": [
-    "Foto dokumentasi di pratinjau Word kini seukuran foto lainnya.",
-    "Sebelumnya foto yang tinggal sendirian di barisnya tampil hampir selebar halaman. Sesudahnya ukurannya sama dengan foto di baris sebelumnya, karena pratinjau mengikuti lebar tabel yang tertulis di dokumen Word — dokumennya sendiri tidak berubah.",
-    "Dialog Pembaruan Aplikasi kini memuat seluruh butir perubahan rilis, bukan satu kalimat yang menyuruh membuka menu Riwayat Pembaruan."
+    "Buat Laporan kini bertanya alat lebih dulu, lalu tanggal dan jenis pemeriksaan.",
+    "Sebelumnya yang ditanyakan lebih dulu adalah tanggal pemeriksaan. Sesudahnya alat dipilih lebih dulu, lalu satu lembar menanyakan tanggal beserta Jenis Pemeriksaan dan Pengujian sekaligus.",
+    "Jenis pemeriksaan yang dipilih di lembar itu langsung tersimpan di laporan, sehingga tidak ditanyakan dua kali di dalam formulir.",
+    "Pada pemeriksaan Pertama, isian \"Laporan Riksa Uji Tahun Sebelumnya\" langsung tidak ditanyakan maupun dicetak.",
+    "Tombol Mulai Pemeriksaan baru aktif setelah jenis pemeriksaannya dipilih, supaya tidak ada penolakan di dalam wizard."
   ],
-  "publishedAt": "2026-12-01T10:53:53+00:00"
+  "publishedAt": "2026-12-01T12:55:49+00:00"
 }
