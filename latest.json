@@ -5,7 +5,10 @@
   "sha256": "ebbff360d5d749d340faf03d1c0ae36b78fb339b6fef74a8609cb722f8528aa9",
   "size": 50279815,
   "notes": [
-    "Pembaruan SINERGI K3 0.119.1 (build 318). Rincian lengkap ada di menu Riwayat Pembaruan."
+    "Kartu tindakan di Beranda kini berdampingan dua kolom.",
+    "Sebelumnya keempat spanduk tindakan bertumpuk selebar layar, satu per satu. Sesudahnya revisi, antrean pemeriksaan, riksa ulang, dan draf mengendap berbagi satu baris dua kolom.",
+    "Sebelumnya dua spanduk yang tampil bersamaan menghabiskan hampir satu layar sebelum ringkasan status terlihat. Sesudahnya donat status dan grafik langsung terlihat tanpa menggulir.",
+    "Spanduk yang tampil sendirian tetap selebar layar, supaya tidak ada setengah kartu yang menggantung di sebelah kiri."
   ],
-  "publishedAt": "2026-12-01T10:12:27+00:00"
+  "publishedAt": "2026-12-01T10:33:59+00:00"
 }
