@@ -1,12 +1,14 @@
 {
-  "version": "0.119.4",
-  "build": 321,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.4-arm64-release.apk",
-  "sha256": "43afd3bdbf9dad6306918296f6094137c991eb712a4b92bea05a53f1f81bd88f",
-  "size": 50279815,
+  "version": "0.119.5",
+  "build": 322,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.5-arm64-release.apk",
+  "sha256": "8609ef0c613330d1ce6ad0645d5ccfd48fb52d8a1a17bf23628ac19dad83e13a",
+  "size": 50279811,
   "notes": [
-    "Pilihan Jenis Pemeriksaan dan Pengujian di lembar Buat Laporan kini dua kolom.",
-    "Sebelumnya keempat pilihan memakai satu baris penuh masing-masing, sehingga lembar Buat Laporan memanjang sampai bawah layar. Sesudahnya dua pilihan sebaris: Pertama & Berkala, lalu Khusus & Ulang."
+    "Surat Permohonan kini mencetak tanggal Ditetapkan SKP dan jarak halamannya lebih rapi.",
+    "Sebelumnya baris Nomor & tanggal SKP hanya berisi nomor. Sesudahnya tanggal Ditetapkan dari Manajemen Data → SKP ikut tercetak.",
+    "Ruang tanda tangan tidak lagi memakai baris Enter kosong, sehingga jarak pemohon ke nama pejabat proporsional.",
+    "Baris SKP di Manajemen Data kini selalu menyebut tanggal ditetapkannya, termasuk saat masih kosong."
   ],
-  "publishedAt": "2026-12-01T13:33:09+00:00"
+  "publishedAt": "2026-12-01T23:19:23+00:00"
 }
