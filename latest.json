@@ -1,14 +1,14 @@
 {
-  "version": "0.119.6",
-  "build": 323,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.6-arm64-release.apk",
-  "sha256": "c103a14d2fe67d600e20521d0c05a20df4f4b9ce629d9d9c5a02dae799256caa",
+  "version": "0.119.8",
+  "build": 325,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.8-arm64-release.apk",
+  "sha256": "fd1c7cb9cd1226f0ebbc7577c30e033c17012a27daef3cc0bb9e2f5a508addc0",
   "size": 51151103,
   "notes": [
-    "Ukuran LHPP di bawah 5 MB, dan Bab IV mencetak nomor SKP tanpa tanggal.",
-    "Foto dokumentasi dikompres sebelum disisipkan; DOCX maksimal 5 MB.",
-    "Bab IV LHPP mencetak nomor SKP saja, tanpa tanggal ditetapkan.",
-    "Simulator 92 dokumen mengikuti jenis pemeriksaan dan kolom Hasil."
+    "Gerbang foto Word mengunduh sendiri, dan No. Pengesahan tidak muncul pada pemeriksaan Pertama.",
+    "Tombol Buat Dokumen Word mencoba unduh foto dari R2 sebelum menahan laporan.",
+    "Pemeriksaan Pertama tidak lagi menampilkan baris No. Pengesahan Pemakaian di formulir maupun LHPP.",
+    "Simulator 92 dokumen memakai foto R2 dan alur unduh terbaru."
   ],
-  "publishedAt": "2026-12-02T06:56:15+00:00"
+  "publishedAt": "2026-12-02T09:41:41+00:00"
 }

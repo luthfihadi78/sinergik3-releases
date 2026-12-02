@@ -1,10 +1,10 @@
-# SINERGI K3 — Rilis 0.119.6 (build 323)
+# SINERGI K3 — Rilis 0.119.8 (build 325)
 
-APK terbaru di kanal ini: `SINERGI-K3-v0.119.6-arm64-release.apk`
+APK terbaru di kanal ini: `SINERGI-K3-v0.119.8-arm64-release.apk`
 
 ## Catatan perilisan
-- Dokumen Word LHPP kini dioptimasi: foto dokumentasi dikompres sebelum disisipkan, dengan batas maksimal **5 MB**.
-- Bab IV LHPP mencetak **nomor SKP saja**, tanpa tanggal ditetapkan.
-- Simulator 92 dokumen kini mengikuti jenis pemeriksaan dan kolom Hasil pada formulir terbaru.
+- Tombol **Buat Dokumen Word** kini mencoba mengunduh foto dokumentasi dari R2 lebih dulu sebelum menahan laporan.
+- **No. Pengesahan Pemakaian** tidak lagi muncul pada pemeriksaan berjenis **Pertama**, baik di formulir maupun di LHPP.
+- Simulator 92 dokumen kini mengikuti penyimpanan foto R2 dan alur unduh terbaru.
 
 Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
