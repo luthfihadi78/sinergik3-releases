@@ -1,14 +1,14 @@
 {
-  "version": "0.119.5",
-  "build": 322,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.5-arm64-release.apk",
-  "sha256": "8609ef0c613330d1ce6ad0645d5ccfd48fb52d8a1a17bf23628ac19dad83e13a",
-  "size": 50279811,
+  "version": "0.119.6",
+  "build": 323,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.6-arm64-release.apk",
+  "sha256": "c103a14d2fe67d600e20521d0c05a20df4f4b9ce629d9d9c5a02dae799256caa",
+  "size": 51151103,
   "notes": [
-    "Surat Permohonan kini mencetak tanggal Ditetapkan SKP dan jarak halamannya lebih rapi.",
-    "Sebelumnya baris Nomor & tanggal SKP hanya berisi nomor. Sesudahnya tanggal Ditetapkan dari Manajemen Data → SKP ikut tercetak.",
-    "Ruang tanda tangan tidak lagi memakai baris Enter kosong, sehingga jarak pemohon ke nama pejabat proporsional.",
-    "Baris SKP di Manajemen Data kini selalu menyebut tanggal ditetapkannya, termasuk saat masih kosong."
+    "Ukuran LHPP di bawah 5 MB, dan Bab IV mencetak nomor SKP tanpa tanggal.",
+    "Foto dokumentasi dikompres sebelum disisipkan; DOCX maksimal 5 MB.",
+    "Bab IV LHPP mencetak nomor SKP saja, tanpa tanggal ditetapkan.",
+    "Simulator 92 dokumen mengikuti jenis pemeriksaan dan kolom Hasil."
   ],
-  "publishedAt": "2026-12-01T23:19:23+00:00"
+  "publishedAt": "2026-12-02T06:56:15+00:00"
 }
