@@ -1,10 +1,10 @@
-# SINERGI K3 — Rilis 0.119.8 (build 325)
+# SINERGI K3 — Rilis 0.119.9 (build 326)
 
-APK terbaru di kanal ini: `SINERGI-K3-v0.119.8-arm64-release.apk`
+APK terbaru di kanal ini: `SINERGI-K3-v0.119.9-arm64-release.apk`
 
 ## Catatan perilisan
-- Tombol **Buat Dokumen Word** kini mencoba mengunduh foto dokumentasi dari R2 lebih dulu sebelum menahan laporan.
-- **No. Pengesahan Pemakaian** tidak lagi muncul pada pemeriksaan berjenis **Pertama**, baik di formulir maupun di LHPP.
-- Simulator 92 dokumen kini mengikuti penyimpanan foto R2 dan alur unduh terbaru.
+- **Pemeriksaan Pertama** kini benar-benar tanpa **No. Pengesahan Pemakaian** di formulir, Surat Permohonan, maupun berkas Word.
+- Judul kelompok **Identitas Riksa Uji** tidak lagi tercetak kosong.
+- Berkas Word hasil ekspor lama dibersihkan saat aplikasi dimulai agar tidak lagi memakai template lama.
 
 Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
