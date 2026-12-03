@@ -1,14 +1,14 @@
 {
-  "version": "0.119.9",
-  "build": 326,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.119.9-arm64-release.apk",
-  "sha256": "14f033f4cab4b0a810be19929506856a7ff40fcbca8c97347c5bc17e8f3dd50f",
-  "size": 51151103,
+  "version": "0.120.0",
+  "build": 327,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.120.0-arm64-release.apk",
+  "sha256": "eaa9c2cce865ec1d0a17e1336f06266a82eeac6da8db9d2b19e1d502a26c896e",
+  "size": 51151123,
   "notes": [
-    "Pemeriksaan Pertama benar-benar tanpa No. Pengesahan Pemakaian.",
-    "Surat Permohonan tidak lagi mencetak baris nomor suket pada pemeriksaan Pertama.",
-    "Judul kelompok Identitas Riksa Uji tidak lagi tercetak kosong di formulir.",
-    "Berkas Word hasil ekspor lama dibersihkan saat aplikasi dimulai."
+    "Personel yang dihapus tidak muncul lagi; subjudul LHPP tanpa paragraf kosong.",
+    "Nisan penghapusan kini selalu tercatat, sehingga akun yang dihapus Admin tidak bangkit lewat sinkronisasi atau login ulang.",
+    "Nisan penghapusan lama ikut dipindahkan ke daftar yang menyeberang ke semua perangkat.",
+    "Paragraf kosong sebelum subjudul A–L dihapus; jarak ke tabel tetap proporsional."
   ],
-  "publishedAt": "2026-12-02T11:56:22+00:00"
+  "publishedAt": "2026-12-03T08:27:41+00:00"
 }

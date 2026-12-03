@@ -1,10 +1,10 @@
-# SINERGI K3 — Rilis 0.119.9 (build 326)
+# SINERGI K3 — Rilis 0.120.0 (build 327)
 
-APK terbaru di kanal ini: `SINERGI-K3-v0.119.9-arm64-release.apk`
+APK terbaru di kanal ini: `SINERGI-K3-v0.120.0-arm64-release.apk`
 
 ## Catatan perilisan
-- **Pemeriksaan Pertama** kini benar-benar tanpa **No. Pengesahan Pemakaian** di formulir, Surat Permohonan, maupun berkas Word.
-- Judul kelompok **Identitas Riksa Uji** tidak lagi tercetak kosong.
-- Berkas Word hasil ekspor lama dibersihkan saat aplikasi dimulai agar tidak lagi memakai template lama.
+- Penghapusan personel oleh **Admin/Administrator** kini benar-benar tersimpan sebagai nisan, sehingga data yang sudah dihapus tidak muncul kembali lewat sinkronisasi, refresh, login ulang, atau pemuatan ulang aplikasi.
+- Nisan penghapusan dari versi lama ikut dipindahkan ke daftar yang menyeberang ke seluruh perangkat.
+- **Paragraf kosong sebelum subjudul** A–L pada LHPP dihapus, termasuk `H. INSTALASI LISTRIK`; jarak subjudul ke tabel di bawahnya tetap proporsional.
 
 Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
