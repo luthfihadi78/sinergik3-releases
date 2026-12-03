@@ -1,13 +1,14 @@
 {
-  "version": "0.120.1",
-  "build": 328,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.120.1-arm64-release.apk",
-  "sha256": "ac2c131648670bf10573f1e8c70b62ebc4c756c1200b047f3f086187022864a6",
-  "size": 51151123,
+  "version": "0.121.0",
+  "build": 329,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.121.0-arm64-release.apk",
+  "sha256": "c7f57b3eb7bf683e4bf33cb4687103ace94c4c241c4b1880bd0f27bf8a75c6e2",
+  "size": 50410903,
   "notes": [
-    "Tombol Setujui dan Minta Revisi bekerja lagi untuk Admin, Administrasi, dan Direktur.",
-    "Keputusan review kembali tersimpan dan menyeberang ke perangkat lain selama layanan server belum aktif.",
-    "Peran lain tetap tidak dapat menyetujui atau meminta revisi."
+    "Buat Dokumen Word tidak lagi gagal; Riksa Uji Berikutnya dipilih 1 atau 2 tahun.",
+    "Buat Dokumen Word berhasil pada laporan dengan banyak foto dan pindaian surat SKP.",
+    "Riksa Uji Berikutnya cukup dipilih 1 atau 2 tahun; bawaannya mengikuti jenis alat.",
+    "Kartu ringkasan Beranda lebih ringkas; daftar temuan punya kotak cari."
   ],
-  "publishedAt": "2026-12-03T10:32:35+00:00"
+  "publishedAt": "2026-12-03T21:51:57+00:00"
 }

@@ -1,10 +1,12 @@
-# SINERGI K3 — Rilis 0.120.0 (build 327)
+SINERGI K3 0.99.39 (build 248)
 
-APK terbaru di kanal ini: `SINERGI-K3-v0.120.0-arm64-release.apk`
+Status laporan dan tombol Word kini menempel di kanan tabel Daftar Laporan
+maupun tab Setujui. Sebelumnya keduanya melayang di tengah baris, dan pada
+laporan yang belum bernomor — Draf — posisi itu membuat barisnya terbaca
+seperti tabel yang belum selesai.
 
-## Catatan perilisan
-- Penghapusan personel oleh **Admin/Administrator** kini benar-benar tersimpan sebagai nisan, sehingga data yang sudah dihapus tidak muncul kembali lewat sinkronisasi, refresh, login ulang, atau pemuatan ulang aplikasi.
-- Nisan penghapusan dari versi lama ikut dipindahkan ke daftar yang menyeberang ke seluruh perangkat.
-- **Paragraf kosong sebelum subjudul** A–L pada LHPP dihapus, termasuk `H. INSTALASI LISTRIK`; jarak subjudul ke tabel di bawahnya tetap proporsional.
+Tidak ada perubahan pada nomor registrasi, template formulir, maupun laporan
+yang sudah tersimpan. Data laporan di perangkat tidak tersentuh oleh
+pembaruan ini.
 
-Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
+Perbarui lewat menu Pembaruan Aplikasi.
