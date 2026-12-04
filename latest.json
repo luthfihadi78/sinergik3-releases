@@ -1,15 +1,14 @@
 {
-  "version": "0.121.1",
-  "build": 331,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.121.1-arm64-release.apk",
-  "sha256": "356d511454dc71dff140cf9a725abd7638d58a423c35ee1c0fe9a50c16c23b95",
-  "size": 51282379,
+  "version": "0.121.2",
+  "build": 332,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.121.2-arm64-release.apk",
+  "sha256": "e4cf69f3d99d64c2184c43de2287871d207bdaf884383cb4edbb2aebffee6de3",
+  "size": 51329155,
   "notes": [
-    "Tanda tangan tercetak di LHPP dan Surat Permohonan.",
-    "Ahli K3 dan direktur PJK3 dapat mengunggah tanda tangan sendiri lewat Pengaturan › Tanda Tangan; gambar yang aktif dicetak otomatis di dokumen yang dibuat berikutnya.",
-    "Tautan penanda tangan memakai akun pada laporan (Ahli K3) dan akun direktur yang ditautkan Admin di Manajemen Data (PJK3), sehingga tanda tangan bukan orang lain yang tercetak.",
-    "Belum diunggah atau Nonaktif: dokumen tetap dibuat dengan ruang tanda tangan basah, tanpa gambar dan tanpa catatan di dalam dokumen.",
-    "Berkas tanda tangan ikut Cadangan & Sinkronisasi Data."
+    "Tanda tangan direktur dan Ahli K3 sudah terpasang otomatis.",
+    "LHPP dan Surat Permohonan mencetak tanda tangan Direktur PJK3 serta Ahli K3 tanpa perlu diunggah lebih dulu di Pengaturan.",
+    "Tanda tangan yang diunggah sendiri tetap dipakai lebih dulu; menghapus unggahan mengembalikan dokumen ke tanda tangan bawaan.",
+    "Layar Pengaturan › Tanda Tangan menampilkan gambar bawaan yang sedang dipakai."
   ],
-  "publishedAt": "2026-12-04T08:37:04+00:00"
+  "publishedAt": "2026-12-04T12:18:06+00:00"
 }
