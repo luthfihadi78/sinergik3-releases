@@ -1,14 +1,15 @@
 {
-  "version": "0.122.2",
-  "build": 335,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.122.2-arm64-release.apk",
-  "sha256": "cb1c2c1c80787eb8eef6d7ff09e114c41fb6c3ae36cf7b6e4ecf246d90271bb3",
+  "version": "0.122.3",
+  "build": 336,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.122.3-arm64-release.apk",
+  "sha256": "e31ac0218cc7c71a39b316efffaa9a46e8025a1a99baa0f76da21bf60b7c611b",
   "size": 50913037,
   "notes": [
-    "Tanda tangan Ahli K3 yang sudah tersimpan kini ikut tercetak, walau laporan dibuat orang lain.",
-    "LHPP mencetak tanda tangan Ahli K3 yang sudah ada meski laporannya dibuat Admin atau petugas lain, bukan oleh orangnya sendiri.",
-    "Nama Ahli K3 dipetakan ke akunnya hanya bila menunjuk tepat satu personel yang sudah tertaut; nama kembar tetap memakai ruang tanda tangan basah.",
-    "Dialog \"tanda tangan belum siap\" tidak lagi muncul untuk penanda tangan yang tanda tangannya sudah tersedia."
+    "Menu Manajemen Data tampil sebagai buku induk: jumlah data terlihat sebelum digulir, dan baris yang perlu perhatian langsung menonjol.",
+    "Setiap tab dibuka dengan kepala daftar berisi jumlah data serta ringkasan berapa yang perlu perhatian.",
+    "Tabel, pintasan, dan kepala daftar kini satu lembar yang utuh — bukan kartu-kartu terpisah dengan kepala tabel berwarna lain.",
+    "Baris yang membawa peringatan (akun dan HP tidak sepakat, atau belum punya data Ahli K3) diberi latar, sehingga terbaca tanpa membuka barisnya.",
+    "Tab Personel, Pemilik Perusahaan, dan PJK3 memakai bentuk pil yang sama, dan sejajar dengan daftar di layar tablet."
   ],
-  "publishedAt": "2026-12-05T06:31:39+00:00"
+  "publishedAt": "2026-12-05T08:32:45+00:00"
 }
