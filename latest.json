@@ -1,14 +1,14 @@
 {
-  "version": "0.121.2",
-  "build": 332,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.121.2-arm64-release.apk",
-  "sha256": "e4cf69f3d99d64c2184c43de2287871d207bdaf884383cb4edbb2aebffee6de3",
-  "size": 51329155,
+  "version": "0.122.0",
+  "build": 333,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.122.0-arm64-release.apk",
+  "sha256": "63ded290c409d97d6650136de6acc07a25529f1fa011e3c0eaaa90ce1dc6e85d",
+  "size": 50913021,
   "notes": [
-    "Tanda tangan direktur dan Ahli K3 sudah terpasang otomatis.",
-    "LHPP dan Surat Permohonan mencetak tanda tangan Direktur PJK3 serta Ahli K3 tanpa perlu diunggah lebih dulu di Pengaturan.",
-    "Tanda tangan yang diunggah sendiri tetap dipakai lebih dulu; menghapus unggahan mengembalikan dokumen ke tanda tangan bawaan.",
-    "Layar Pengaturan › Tanda Tangan menampilkan gambar bawaan yang sedang dipakai."
+    "SKP dikelola dari tab pemiliknya, dan tanda tangan personel tercetak otomatis.",
+    "Manajemen Data kini tiga tab: SKP Ahli K3 di tab Personel, SKP Perusahaan di tab PJK3.",
+    "Tanda Tangan Personel dapat dibuka langsung dari tab Personel.",
+    "LHPP dan Surat Permohonan mencetak tanda tangan personel beserta stempel perusahaan."
   ],
-  "publishedAt": "2026-12-04T12:18:06+00:00"
+  "publishedAt": "2026-12-05T02:46:32+00:00"
 }
