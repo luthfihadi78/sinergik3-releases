@@ -1,14 +1,14 @@
 {
-  "version": "0.122.1",
-  "build": 334,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.122.1-arm64-release.apk",
-  "sha256": "8211e682f1967f9e9f4c117efd88426db48a159d817bee6b55c095afe3ffc22a",
+  "version": "0.122.2",
+  "build": 335,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.122.2-arm64-release.apk",
+  "sha256": "cb1c2c1c80787eb8eef6d7ff09e114c41fb6c3ae36cf7b6e4ecf246d90271bb3",
   "size": 50913037,
   "notes": [
-    "Manajemen Data dirapikan; stempel perusahaan tercetak di belakang tanda tangan seperti dokumen acuan.",
-    "Daftar Personel, Pemilik, dan PJK3: judul kolom sejajar dengan isinya, dan nama tidak lagi terhimpit tiga kolom kanan.",
-    "Pintu Tanda Tangan Personel, SKP Ahli K3, SKP Perusahaan, dan pendaftaran Kode HP manual disusun sebagai satu kelompok.",
-    "LHPP dan Surat Permohonan mencetak stempel di belakang tanda tangan; data tanda tangan dan stempel tetap terpisah."
+    "Tanda tangan Ahli K3 yang sudah tersimpan kini ikut tercetak, walau laporan dibuat orang lain.",
+    "LHPP mencetak tanda tangan Ahli K3 yang sudah ada meski laporannya dibuat Admin atau petugas lain, bukan oleh orangnya sendiri.",
+    "Nama Ahli K3 dipetakan ke akunnya hanya bila menunjuk tepat satu personel yang sudah tertaut; nama kembar tetap memakai ruang tanda tangan basah.",
+    "Dialog \"tanda tangan belum siap\" tidak lagi muncul untuk penanda tangan yang tanda tangannya sudah tersedia."
   ],
-  "publishedAt": "2026-12-05T05:24:02+00:00"
+  "publishedAt": "2026-12-05T06:31:39+00:00"
 }
