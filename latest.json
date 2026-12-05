@@ -1,14 +1,14 @@
 {
-  "version": "0.122.4",
-  "build": 337,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.122.4-arm64-release.apk",
-  "sha256": "d68d1be78ad6ceba20e065fcc51def2ef0433e64d5bc4e31a7a32531e93aa927",
-  "size": 50913037,
+  "version": "0.123.0",
+  "build": 338,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.123.0-arm64-release.apk",
+  "sha256": "c149604d2ef6ac7fdc72184359619dc2809f204c33ff39eaf7e0c87175771b92",
+  "size": 51044169,
   "notes": [
-    "Surat Permohonan mengikuti dokumen acuan persis, dan tanda tangan tidak lagi menutupi stempel.",
-    "Surat Permohonan memakai kertas F4 8,5 × 13 inci, margin, jarak, dan susunan blok yang sama dengan dokumen acuan — tanpa bingkai dan tanpa kaki halaman.",
-    "Tanda tangan dan stempel tercetak menumpuk seperti dokumen acuan, dan latar putihnya dibuang sehingga tidak menutupi stempel.",
-    "Daftar Tanda Tangan di Pengaturan tidak lagi bertumpuk pada layar HP sempit."
+    "Ekspor daftar laporan ke Excel, dan pengingat riksa uji berikutnya di Beranda.",
+    "Daftar Laporan bisa diekspor ke Excel mengikuti filter yang sedang aktif: pemilik, nomor registrasi, Ahli K3, PJK3, tanggal pemeriksaan, riksa uji berikutnya, dan status.",
+    "Beranda memuat tabel Riksa Uji Berikutnya — alat muncul tiga bulan sebelum tenggat, lengkap dengan sisa harinya.",
+    "Tenggat riksa ulang mengikuti jangka waktu 1 atau 2 tahun yang dipilih pada laporan."
   ],
-  "publishedAt": "2026-12-05T12:45:48+00:00"
+  "publishedAt": "2026-12-05T22:12:50+00:00"
 }
