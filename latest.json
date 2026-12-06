@@ -1,14 +1,16 @@
 {
-  "version": "0.123.0",
-  "build": 338,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.123.0-arm64-release.apk",
-  "sha256": "c149604d2ef6ac7fdc72184359619dc2809f204c33ff39eaf7e0c87175771b92",
-  "size": 51044169,
+  "version": "0.124.0",
+  "build": 339,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.0-arm64-release.apk",
+  "sha256": "98bb0f0b4ef7a73aa1a9c0a6d0dcfadf13e9a516c1a6fbb49d0147f7d4347f53",
+  "size": 51824252,
   "notes": [
-    "Ekspor daftar laporan ke Excel, dan pengingat riksa uji berikutnya di Beranda.",
-    "Daftar Laporan bisa diekspor ke Excel mengikuti filter yang sedang aktif: pemilik, nomor registrasi, Ahli K3, PJK3, tanggal pemeriksaan, riksa uji berikutnya, dan status.",
-    "Beranda memuat tabel Riksa Uji Berikutnya — alat muncul tiga bulan sebelum tenggat, lengkap dengan sisa harinya.",
-    "Tenggat riksa ulang mengikuti jangka waktu 1 atau 2 tahun yang dipilih pada laporan."
+    "Tanda tangan kini satu gambar gabungan dengan stempel perusahaan, terikat pada personel dan PJK3-nya.",
+    "Tanda tangan Ahli K3 dan stempel perusahaan disimpan sebagai SATU gambar, sehingga dokumen resmi tidak lagi mencetak dua gambar yang saling menumpuk.",
+    "Satu personel bisa memegang gambar berbeda untuk tiap PJK3 — mis. Toba Royal dan Bintang Maratur — tanpa akun ganda, dan gambar dipilih otomatis mengikuti PJK3 laporan.",
+    "Cadangan dan pemulihan ikut membawa gambar gabungan beserta perusahaan yang menaunginya, sedangkan cadangan lama tetap bisa dipulihkan.",
+    "Ekspor daftar laporan ke Excel memuat kolom Jenis Objek K3, sehingga unit yang berbagi satu form tetap bisa dibedakan di luar aplikasi.",
+    "Tampilan aplikasi kini satu bahasa: layar masuk, Pengaturan, navigasi, dan Beranda memakai gaya yang sama dengan Manajemen Data."
   ],
-  "publishedAt": "2026-12-05T22:12:50+00:00"
+  "publishedAt": "2026-12-06T01:45:29+00:00"
 }
