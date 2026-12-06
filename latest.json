@@ -1,14 +1,13 @@
 {
-  "version": "0.124.1",
-  "build": 340,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.1-arm64-release.apk",
-  "sha256": "4338489b95cd1f428fb2e16c23c17213bfd39ff269bda1d515a0bc59393d3ef4",
+  "version": "0.124.2",
+  "build": 341,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.2-arm64-release.apk",
+  "sha256": "a72d86f8c9a5112d695fec79ad482cf380cce80a4d981abc8f12e2d8c551e1b5",
   "size": 51824252,
   "notes": [
-    "Gambar tanda tangan bawaan kini berlaku untuk seluruh personel, dan statusnya di menu Tanda Tangan sesuai yang benar-benar dicetak.",
-    "Dua belas personel punya gambar bawaan (sebelumnya hanya empat), sehingga dokumen tidak lagi dibuat dengan ruang tanda tangan basah untuk orang yang gambarnya ikut disertakan aplikasi.",
-    "Menu Tanda Tangan menyebut “Aktif (bawaan)” atau “Nonaktif” — tidak lagi “belum ada” untuk gambar yang justru akan dicetak.",
-    "Gambar bawaan tetap bisa dimatikan tanpa mengunggah gambar sendiri."
+    "Daftar Tanda Tangan menampilkan gambar yang benar-benar akan dicetak, termasuk pada perangkat yang berkas semaiannya belum ada.",
+    "Pratinjau setiap baris di menu Tanda Tangan kini memakai gambar yang sama dengan yang dicetak dokumen, bukan hanya berkas salinan di perangkat — tidak lagi ikon “gambar tidak tersedia” pada personel yang tanda tangannya justru disertakan aplikasi.",
+    "Gambar itu juga bisa dibuka besar dari barisnya, sehingga Admin dapat memeriksa gambar sebelum laporan dibuat."
   ],
-  "publishedAt": "2026-12-06T02:55:03+00:00"
+  "publishedAt": "2026-12-06T03:44:23+00:00"
 }
