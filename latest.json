@@ -1,16 +1,14 @@
 {
-  "version": "0.124.0",
-  "build": 339,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.0-arm64-release.apk",
-  "sha256": "98bb0f0b4ef7a73aa1a9c0a6d0dcfadf13e9a516c1a6fbb49d0147f7d4347f53",
+  "version": "0.124.1",
+  "build": 340,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.1-arm64-release.apk",
+  "sha256": "4338489b95cd1f428fb2e16c23c17213bfd39ff269bda1d515a0bc59393d3ef4",
   "size": 51824252,
   "notes": [
-    "Tanda tangan kini satu gambar gabungan dengan stempel perusahaan, terikat pada personel dan PJK3-nya.",
-    "Tanda tangan Ahli K3 dan stempel perusahaan disimpan sebagai SATU gambar, sehingga dokumen resmi tidak lagi mencetak dua gambar yang saling menumpuk.",
-    "Satu personel bisa memegang gambar berbeda untuk tiap PJK3 — mis. Toba Royal dan Bintang Maratur — tanpa akun ganda, dan gambar dipilih otomatis mengikuti PJK3 laporan.",
-    "Cadangan dan pemulihan ikut membawa gambar gabungan beserta perusahaan yang menaunginya, sedangkan cadangan lama tetap bisa dipulihkan.",
-    "Ekspor daftar laporan ke Excel memuat kolom Jenis Objek K3, sehingga unit yang berbagi satu form tetap bisa dibedakan di luar aplikasi.",
-    "Tampilan aplikasi kini satu bahasa: layar masuk, Pengaturan, navigasi, dan Beranda memakai gaya yang sama dengan Manajemen Data."
+    "Gambar tanda tangan bawaan kini berlaku untuk seluruh personel, dan statusnya di menu Tanda Tangan sesuai yang benar-benar dicetak.",
+    "Dua belas personel punya gambar bawaan (sebelumnya hanya empat), sehingga dokumen tidak lagi dibuat dengan ruang tanda tangan basah untuk orang yang gambarnya ikut disertakan aplikasi.",
+    "Menu Tanda Tangan menyebut “Aktif (bawaan)” atau “Nonaktif” — tidak lagi “belum ada” untuk gambar yang justru akan dicetak.",
+    "Gambar bawaan tetap bisa dimatikan tanpa mengunggah gambar sendiri."
   ],
-  "publishedAt": "2026-12-06T01:45:29+00:00"
+  "publishedAt": "2026-12-06T02:55:03+00:00"
 }
