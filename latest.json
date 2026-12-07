@@ -1,13 +1,14 @@
 {
-  "version": "0.124.3",
-  "build": 342,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.3-arm64-release.apk",
-  "sha256": "c0aff2904ef1e7bd451636d4bf108dd067613e13a328bb78a8c0349a7c2d7eaa",
-  "size": 52892476,
+  "version": "0.124.4",
+  "build": 344,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.4-arm64-release.apk",
+  "sha256": "c9565247452c078753642a0e669233c392bbedd7ed282fd067329f73783761d3",
+  "size": 52086720,
   "notes": [
-    "Spasi Bab X LHPP kini sama untuk seluruh jenis alat.",
-    "Narasi kesimpulan, butir syarat keselamatan, dan tenggat tidak lagi bersentuhan pada laporan Elevator, Travelator, dan Eskalator.",
-    "Takaran jarak Bab X disamakan ke 18 template tanpa menambah jumlah halaman."
+    "Elevator angkut mencetak \"Angkut\", dan Bab X seragam untuk semua alat.",
+    "Data Teknis elevator barang kini berbunyi \"Kapasitas Angkut\" dan \"Kecepatan Angkut\", sedangkan satuan Orang tetap pada elevator penumpang.",
+    "Bab X memakai satu narasi kesimpulan baku beserta butir penutup sesuai bidang alatnya.",
+    "Aplikasi tidak lagi gagal dibuka hanya karena Sinkronisasi Data belum siap, dan sebabnya tampil di layar."
   ],
-  "publishedAt": "2026-12-07T05:08:37+00:00"
+  "publishedAt": "2026-12-07T13:55:29+00:00"
 }
