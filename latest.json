@@ -1,13 +1,13 @@
 {
-  "version": "0.124.2",
-  "build": 341,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.2-arm64-release.apk",
-  "sha256": "a72d86f8c9a5112d695fec79ad482cf380cce80a4d981abc8f12e2d8c551e1b5",
-  "size": 51824252,
+  "version": "0.124.3",
+  "build": 342,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.3-arm64-release.apk",
+  "sha256": "c0aff2904ef1e7bd451636d4bf108dd067613e13a328bb78a8c0349a7c2d7eaa",
+  "size": 52892476,
   "notes": [
-    "Daftar Tanda Tangan menampilkan gambar yang benar-benar akan dicetak, termasuk pada perangkat yang berkas semaiannya belum ada.",
-    "Pratinjau setiap baris di menu Tanda Tangan kini memakai gambar yang sama dengan yang dicetak dokumen, bukan hanya berkas salinan di perangkat — tidak lagi ikon “gambar tidak tersedia” pada personel yang tanda tangannya justru disertakan aplikasi.",
-    "Gambar itu juga bisa dibuka besar dari barisnya, sehingga Admin dapat memeriksa gambar sebelum laporan dibuat."
+    "Spasi Bab X LHPP kini sama untuk seluruh jenis alat.",
+    "Narasi kesimpulan, butir syarat keselamatan, dan tenggat tidak lagi bersentuhan pada laporan Elevator, Travelator, dan Eskalator.",
+    "Takaran jarak Bab X disamakan ke 18 template tanpa menambah jumlah halaman."
   ],
-  "publishedAt": "2026-12-06T03:44:23+00:00"
+  "publishedAt": "2026-12-07T05:08:37+00:00"
 }

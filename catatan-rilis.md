@@ -1,12 +1,10 @@
-SINERGI K3 0.99.39 (build 248)
+# SINERGI K3 — Rilis 0.124.3 (build 342)
 
-Status laporan dan tombol Word kini menempel di kanan tabel Daftar Laporan
-maupun tab Setujui. Sebelumnya keduanya melayang di tengah baris, dan pada
-laporan yang belum bernomor — Draf — posisi itu membuat barisnya terbaca
-seperti tabel yang belum selesai.
+APK terbaru di kanal ini: `SINERGI-K3-v0.124.3-arm64-release.apk`
 
-Tidak ada perubahan pada nomor registrasi, template formulir, maupun laporan
-yang sudah tersimpan. Data laporan di perangkat tidak tersentuh oleh
-pembaruan ini.
+## Catatan perilisan
+- **Spasi Bab X LHPP** kini memakai satu takaran yang sama untuk seluruh 18 jenis alat.
+- Narasi kesimpulan, butir syarat keselamatan, dan paragraf tenggat tidak lagi saling bersentuhan pada laporan Elevator, Travelator, dan Eskalator.
+- Jumlah halaman tidak bertambah; gerbang tata letak Word tetap dijalankan.
 
-Perbarui lewat menu Pembaruan Aplikasi.
+Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
