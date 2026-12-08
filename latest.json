@@ -1,12 +1,13 @@
 {
-  "version": "0.124.6",
-  "build": 346,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.6-arm64-release.apk",
-  "sha256": "10ede47c661cf8bd29486a9fd7823e5b6bc8b10e0751770985403f1dab34f6f6",
+  "version": "0.124.7",
+  "build": 347,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.7-arm64-release.apk",
+  "sha256": "f50eea20dbd88d010d2b0f2ad6decec272b0ab97b1be530e64c512ba098e20f9",
   "size": 52086720,
   "notes": [
-    "Aplikasi bisa dibuka lagi di HP yang sudah aktif Sinkronisasi Data.",
-    "Aplikasi tidak lagi berhenti di layar \"Aplikasi belum dapat dibuka\" pada rilis sebelumnya."
+    "Kapasitas Angkut elevator penumpang kini menyebut satuannya, Orang.",
+    "Kotak No. 5 pada Data Teknis elevator penumpang menampilkan \"Orang\", sehingga tidak lagi tertukar dengan kotak kapasitas kg di bawahnya.",
+    "Alat angkut barang tetap tidak menanyakan kapasitas orang, dan dokumen Word tidak berubah."
   ],
-  "publishedAt": "2026-12-08T00:07:41+00:00"
+  "publishedAt": "2026-12-08T00:44:33+00:00"
 }
