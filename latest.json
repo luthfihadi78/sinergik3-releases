@@ -1,13 +1,12 @@
 {
-  "version": "0.124.8",
-  "build": 348,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.8-arm64-release.apk",
-  "sha256": "08505dc388e67a803d47ddffb4449ba4f8522cb7e08c612e8c513fe4c1f9d662",
-  "size": 52086720,
+  "version": "0.124.9",
+  "build": 349,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.9-arm64-release.apk",
+  "sha256": "037497edd7032647f67e1fd95be1e3b74ea7937e482c22362813e1e9597b517d",
+  "size": 52152256,
   "notes": [
-    "Aksi yang gagal kini berbunyi, dan cadangan tidak lagi tertukar dengan pengirimannya.",
-    "Cadangan yang gagal dibagikan tidak lagi dilaporkan sebagai cadangan gagal dibuat — berkasnya sudah tersimpan di perangkat.",
-    "Hapus data, tambah personel, dan setujui permintaan HP menyebut apa yang sudah terjadi bila gagal."
+    "Keempat tombol keputusan review kini berdiri sejajar dalam satu baris.",
+    "Pada laporan yang sedang direview, tombol panah, Minta Revisi, dan Setujui tidak lagi bertumpuk dua baris di layar ponsel."
   ],
-  "publishedAt": "2026-12-08T13:49:38+00:00"
+  "publishedAt": "2026-12-08T22:39:51+00:00"
 }
