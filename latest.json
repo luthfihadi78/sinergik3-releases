@@ -1,14 +1,12 @@
 {
-  "version": "0.124.5",
-  "build": 345,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.5-arm64-release.apk",
-  "sha256": "2d0ed8618803c86895097770251fb2739abb59495874319be451b5895e17caa1",
+  "version": "0.124.6",
+  "build": 346,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.6-arm64-release.apk",
+  "sha256": "10ede47c661cf8bd29486a9fd7823e5b6bc8b10e0751770985403f1dab34f6f6",
   "size": 52086720,
   "notes": [
-    "Menghapus personel kini benar-benar bersih, dan hapus data master menyebut dampaknya lebih dulu.",
-    "Personel yang dihapus tidak muncul lagi setelah sinkronisasi, dan tanda tangannya ikut dibersihkan bila tidak dipakai laporan mana pun.",
-    "Sebelum nama Pemilik, PJK3, atau Personel dihapus, aplikasi menyebut berapa laporan yang masih memakainya.",
-    "Laporan lama tanpa snapshot memakai data terbaru tanpa peringatan yang menyatakan dokumennya berbeda dari salinan aslinya."
+    "Aplikasi bisa dibuka lagi di HP yang sudah aktif Sinkronisasi Data.",
+    "Aplikasi tidak lagi berhenti di layar \"Aplikasi belum dapat dibuka\" pada rilis sebelumnya."
   ],
-  "publishedAt": "2026-12-07T17:21:40+00:00"
+  "publishedAt": "2026-12-08T00:07:41+00:00"
 }
