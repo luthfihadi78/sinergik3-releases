@@ -1,13 +1,13 @@
 {
-  "version": "0.124.7",
-  "build": 347,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.7-arm64-release.apk",
-  "sha256": "f50eea20dbd88d010d2b0f2ad6decec272b0ab97b1be530e64c512ba098e20f9",
+  "version": "0.124.8",
+  "build": 348,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.8-arm64-release.apk",
+  "sha256": "08505dc388e67a803d47ddffb4449ba4f8522cb7e08c612e8c513fe4c1f9d662",
   "size": 52086720,
   "notes": [
-    "Kapasitas Angkut elevator penumpang kini menyebut satuannya, Orang.",
-    "Kotak No. 5 pada Data Teknis elevator penumpang menampilkan \"Orang\", sehingga tidak lagi tertukar dengan kotak kapasitas kg di bawahnya.",
-    "Alat angkut barang tetap tidak menanyakan kapasitas orang, dan dokumen Word tidak berubah."
+    "Aksi yang gagal kini berbunyi, dan cadangan tidak lagi tertukar dengan pengirimannya.",
+    "Cadangan yang gagal dibagikan tidak lagi dilaporkan sebagai cadangan gagal dibuat — berkasnya sudah tersimpan di perangkat.",
+    "Hapus data, tambah personel, dan setujui permintaan HP menyebut apa yang sudah terjadi bila gagal."
   ],
-  "publishedAt": "2026-12-08T00:44:33+00:00"
+  "publishedAt": "2026-12-08T13:49:38+00:00"
 }
