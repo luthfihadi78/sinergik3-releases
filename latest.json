@@ -5,7 +5,9 @@
   "sha256": "7050586f719883a404034b8f34e10854877e0316e39b42af554593335691d3d9",
   "size": 52908824,
   "notes": [
-    "Pembaruan SINERGI K3 0.125.0 (build 351)."
+    "Ekspor Excel Daftar Laporan memuat Bidang, No. Pengesahan, No. Seri, dan Kapasitas.",
+    "Ekspor Daftar Laporan ke Excel kini memuat kolom Bidang, No. Pengesahan, No. Seri, dan Kapasitas.",
+    "Kolom nomor urut dibuang dan seluruh tabel diberi bingkai penuh."
   ],
-  "publishedAt": "2026-12-09T08:57:46+00:00"
+  "publishedAt": "2026-12-09T09:53:45+00:00"
 }
