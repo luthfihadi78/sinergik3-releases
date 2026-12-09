@@ -1,12 +1,14 @@
 {
-  "version": "0.124.9",
-  "build": 349,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.9-arm64-release.apk",
-  "sha256": "037497edd7032647f67e1fd95be1e3b74ea7937e482c22362813e1e9597b517d",
-  "size": 52152256,
+  "version": "0.124.10",
+  "build": 350,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.124.10-arm64-release.apk",
+  "sha256": "a27f297d3b79d23c8898e33a4209f5194c68b93f513338f40fd1195abe3a9972",
+  "size": 52152164,
   "notes": [
-    "Keempat tombol keputusan review kini berdiri sejajar dalam satu baris.",
-    "Pada laporan yang sedang direview, tombol panah, Minta Revisi, dan Setujui tidak lagi bertumpuk dua baris di layar ponsel."
+    "Tombol wizard sejajar, kartu Beranda lebih ringkas, dan No. Reg. berwarna sesuai status laporan.",
+    "Kembali dan Lanjutkan tidak lagi bertumpuk di layar sempit, dan keempat tombol keputusan review berdiri sejajar satu baris.",
+    "Kartu ringkas Beranda tanpa ikon, dengan angka lebih besar yang sejajar dengan semua baris informasinya.",
+    "Lencana No. Reg. pada Daftar Laporan berwarna sesuai status (draf abu-abu, terkirim biru, disetujui hijau), dan jarak judul hirarki dirapatkan."
   ],
-  "publishedAt": "2026-12-08T22:39:51+00:00"
+  "publishedAt": "2026-12-09T00:03:13+00:00"
 }
