@@ -1,12 +1,14 @@
-SINERGI K3 0.99.39 (build 248)
+feat: rilis 0.98.0 — kanal pembaruan dan dokumen .docx bersiap Field-Dokumen terbaru
 
-Status laporan dan tombol Word kini menempel di kanan tabel Daftar Laporan
-maupun tab Setujui. Sebelumnya keduanya melayang di tengah baris, dan pada
-laporan yang belum bernomor — Draf — posisi itu membuat barisnya terbaca
-seperti tabel yang belum selesai.
+Menaikkan versi 0.97.19+182 → 0.98.0+184 lewat tool/release.sh penuh
+(2019 test hijau, layout, tanda tangan, konfigurasi awan, ABI, daftar
+pemariksaan). Entri Riwayat Pembaruan 0.98.0 ditambahkan sehingga
+fix50_test berhenti menolak gerbang rilis.
 
-Tidak ada perubahan pada nomor registrasi, template formulir, maupun laporan
-yang sudah tersimpan. Data laporan di perangkat tidak tersentuh oleh
-pembaruan ini.
+tool/buat_manifest_pembaruan.py dibenahi menghadapi konsol Windows:
+cp1252 tidak punya karakter ✓, sehingga langkah terakhir mati SETELAH
+latest.json tertulis benar (I-192) — kelas kegagalan dua mesin yang
+sama dengan I-133. Sekarang dipaksakan UTF-8 dengan errors=replace.
 
-Perbarui lewat menu Pembaruan Aplikasi.
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+
