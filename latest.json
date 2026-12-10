@@ -1,16 +1,14 @@
 {
-  "version": "0.128.0",
-  "build": 355,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.128.0-arm64-release.apk",
-  "sha256": "e8a63275475b2a0c326df2bc89fc5ee52ce3cc794a6b2cacea6e747009601142",
+  "version": "0.129.0",
+  "build": 356,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.129.0-arm64-release.apk",
+  "sha256": "6665377468e1ba1287050bca3a4371924736f44fa0a7ecc58fbdc6f4973f08fd",
   "size": 52913291,
   "notes": [
-    "Beranda dirapikan mengikuti mockup rev.2: lebih ringkas, lebih jelas, dan tetap terbaca pada teks besar.",
-    "Petugas mendapat pintu \"Draf Saya\" berlencana jumlah draf miliknya; Direktur melihat daftar \"Menunggu review\" beserta hitungan dan pintu \"Lihat semua\".",
-    "Kotak cari Beranda lebih tinggi dan tidak lagi memotong keterangannya, termasuk pada ukuran teks terbesar.",
-    "Donat status selalu menampilkan ikon, nama, dan angka per status, sehingga dua status berwarna sama tetap bisa dibedakan.",
-    "Kartu tren kini berjudul \"Tren pemeriksaan\" dengan keterangan rentang yang benar-benar dipakai datanya.",
-    "Tata letak Beranda diuji pada 320, 360, dan 1.024 dp dengan teks normal sampai 2x, tema terang dan gelap."
+    "Tulisan di seluruh layar dirapikan dan Manajemen Data dibersihkan: lebih ringkas, lebih mudah dibaca.",
+    "Ukuran huruf diturunkan satu tingkat di semua layar — judul, isi, dan label — sehingga lebih banyak isi muat tanpa teks terpotong.",
+    "Daftar Manajemen Data: angka kolom kanan kini menyebut satuannya, nomor baris tidak lagi bersaing dengan nama, dan kolom pemilik memakai satu istilah yang sama di tab dan judulnya.",
+    "Tombol tambah tidak lagi menutupi isi daftar, dan nomor SKP tidak terpotong menjadi empat baris di layar ponsel."
   ],
-  "publishedAt": "2026-12-10T14:01:47+00:00"
+  "publishedAt": "2026-12-10T16:17:07+00:00"
 }
