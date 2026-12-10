@@ -1,17 +1,16 @@
 {
-  "version": "0.127.0",
-  "build": 354,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.127.0-arm64-release.apk",
-  "sha256": "595524272a1c1cb2eee9244747e519534395fb7c6b7c46f51e6f68dd7578345f",
-  "size": 52847735,
+  "version": "0.128.0",
+  "build": 355,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.128.0-arm64-release.apk",
+  "sha256": "e8a63275475b2a0c326df2bc89fc5ee52ce3cc794a6b2cacea6e747009601142",
+  "size": 52913291,
   "notes": [
-    "Beranda menampilkan SATU tindakan yang paling mendesak, dan lembar aksi laporan dikelompokkan menurut akibatnya.",
-    "Beranda hanya menampilkan satu banner tindakan: Perlu Revisi lebih dulu, lalu antrean persetujuan, draf yang mengendap, dan riksa ulang yang mendekati tenggat.",
-    "Kartu Laporan aktif menampilkan tahapan status (Draf, Terkirim, Sedang Diperiksa, Disetujui) beserta cabang Perlu Revisi.",
-    "Laporan aktif bagi Petugas adalah laporan yang TERAKHIR dikerjakan, bukan yang paling lama mengendap.",
-    "Lembar aksi laporan dipisah menjadi Lanjutkan pekerjaan, Dokumen, dan Arsip — dan bisa digulir pada ukuran teks besar.",
-    "Tombol L dan S pada daftar laporan kini benar-benar 48 dp sehingga lebih mudah ditekan dengan sarung tangan.",
-    "Jadwal Riksa Ulang menampilkan jumlah alat per tenggat dan susunan yang lebih ringkas."
+    "Beranda dirapikan mengikuti mockup rev.2: lebih ringkas, lebih jelas, dan tetap terbaca pada teks besar.",
+    "Petugas mendapat pintu \"Draf Saya\" berlencana jumlah draf miliknya; Direktur melihat daftar \"Menunggu review\" beserta hitungan dan pintu \"Lihat semua\".",
+    "Kotak cari Beranda lebih tinggi dan tidak lagi memotong keterangannya, termasuk pada ukuran teks terbesar.",
+    "Donat status selalu menampilkan ikon, nama, dan angka per status, sehingga dua status berwarna sama tetap bisa dibedakan.",
+    "Kartu tren kini berjudul \"Tren pemeriksaan\" dengan keterangan rentang yang benar-benar dipakai datanya.",
+    "Tata letak Beranda diuji pada 320, 360, dan 1.024 dp dengan teks normal sampai 2x, tema terang dan gelap."
   ],
-  "publishedAt": "2026-12-10T06:22:09+00:00"
+  "publishedAt": "2026-12-10T14:01:47+00:00"
 }
