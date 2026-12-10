@@ -1,13 +1,14 @@
 {
-  "version": "0.129.1",
-  "build": 357,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.129.1-arm64-release.apk",
-  "sha256": "663e02d3a6b13f8802dbc161c336b0b6287560018d9f4d0d13387de5fe0bd33d",
-  "size": 52913291,
+  "version": "0.130.0",
+  "build": 358,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.130.0-arm64-release.apk",
+  "sha256": "99c01c610e564477681ba3ac1b80fe2e273b62809818d316a5afd60b6d5d37ed",
+  "size": 52250572,
   "notes": [
-    "Ukuran huruf dikecilkan sekali lagi dan kini sepenuhnya mengikuti setelan ukuran teks di HP.",
-    "Isi, judul, dan keterangan memakai ukuran yang lebih kecil, sehingga daftar dan formulir memuat lebih banyak tanpa teks terpotong.",
-    "Kerangka Beranda ikut menyesuaikan tinggi teks, jadi layar tidak lagi melompat saat data laporan selesai dimuat."
+    "Tampilan memakai huruf bawaan HP dan ukuran huruf mengikuti setelan perangkat, tanpa huruf yang dipaksakan.",
+    "Huruf antarmuka kini huruf bawaan platform — Roboto di Android, San Francisco di iOS — sehingga aplikasi terasa menyatu dengan HP.",
+    "Bar navigasi bawah bertambah tinggi mengikuti ukuran teks perangkat, jadi labelnya tidak terpotong pada teks terbesar.",
+    "Dokumen Word dan pratinjaunya tetap memakai Archivo Narrow agar dokumen resmi identik di semua perangkat."
   ],
-  "publishedAt": "2026-12-10T17:38:28+00:00"
+  "publishedAt": "2026-12-10T19:05:36+00:00"
 }
