@@ -1,14 +1,14 @@
 {
-  "version": "0.130.0",
-  "build": 358,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.130.0-arm64-release.apk",
-  "sha256": "99c01c610e564477681ba3ac1b80fe2e273b62809818d316a5afd60b6d5d37ed",
-  "size": 52250572,
+  "version": "0.131.0",
+  "build": 359,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.131.0-arm64-release.apk",
+  "sha256": "fd849b421d14a96357b837c00f55a03a7b18a7b78322ec0682d25dea2fd6036c",
+  "size": 52184928,
   "notes": [
-    "Tampilan memakai huruf bawaan HP dan ukuran huruf mengikuti setelan perangkat, tanpa huruf yang dipaksakan.",
-    "Huruf antarmuka kini huruf bawaan platform — Roboto di Android, San Francisco di iOS — sehingga aplikasi terasa menyatu dengan HP.",
-    "Bar navigasi bawah bertambah tinggi mengikuti ukuran teks perangkat, jadi labelnya tidak terpotong pada teks terbesar.",
-    "Dokumen Word dan pratinjaunya tetap memakai Archivo Narrow agar dokumen resmi identik di semua perangkat."
+    "Beranda lebih ringkas: tanpa kotak cari, banner, dan aksi cepat, serta legenda status hanya memuat yang berisi laporan.",
+    "Kotak cari, banner tindakan, dan baris aksi cepat di Beranda tidak lagi ditampilkan — pencarian ada di tab Laporan, dan pintu lainnya di navigasi serta menu akun.",
+    "Legenda Status Laporan tidak lagi menampilkan status yang jumlahnya nol, sehingga angkanya terbaca lebih cepat.",
+    "Keterangan rentang di bawah Tren pemeriksaan dihapus karena hanya mengulang periode yang sudah terlihat di grafiknya."
   ],
-  "publishedAt": "2026-12-10T19:05:36+00:00"
+  "publishedAt": "2026-12-10T23:44:12+00:00"
 }
