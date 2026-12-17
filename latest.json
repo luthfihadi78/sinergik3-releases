@@ -1,13 +1,15 @@
 {
-  "version": "0.132.0",
-  "build": 360,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.0-arm64-release.apk",
-  "sha256": "8eb7897de291435a8fdb2acee5fec1a3072c4ff0ddb260e486d66502ce95e4e3",
-  "size": 52184928,
+  "version": "0.132.2",
+  "build": 362,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.2-arm64-release.apk",
+  "sha256": "27e597e227086cf4d6ef4ff018e53494b92c90e21f25462bc581027437a74a4a",
+  "size": 43737010,
   "notes": [
-    "Tampilan kembali memakai huruf Archivo Narrow yang lebih rapat dan ringkas.",
-    "Seluruh layar kembali memakai huruf Archivo Narrow, sehingga lebih banyak teks muat tanpa terpotong.",
-    "Ukuran huruf tetap mengikuti setelan ukuran teks di HP."
+    "Login tetap bisa dipakai saat jaringan putus, dan sidik jari langsung masuk tanpa tertahan di loading.",
+    "Login offline memakai akun dan sandi yang tersimpan di HP; aplikasi memberi tanda sedang offline.",
+    "Sidik jari yang valid langsung masuk tanpa menunggu server.",
+    "Kamera memfokuskan objek secara otomatis dan bisa diketuk untuk fokus.",
+    "Nama pemilik perusahaan bisa diketik manual pada formulir laporan."
   ],
-  "publishedAt": "2026-12-12T20:26:51+00:00"
+  "publishedAt": "2026-12-17T22:26:04+00:00"
 }
