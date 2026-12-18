@@ -1,14 +1,14 @@
 {
-  "version": "0.132.4",
-  "build": 364,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.4-arm64-release.apk",
-  "sha256": "61da126b4325c563de593c3d000f38a3c189047ea7750cbd8c059b49c0ee6ae7",
+  "version": "0.132.5",
+  "build": 365,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.5-arm64-release.apk",
+  "sha256": "5d8ea21bf74e6480a0320ea06957c2b16dd18f0b6522d4ea55e6c5bf8408771b",
   "size": 43671470,
   "notes": [
-    "Tampilan antarmuka lebih rapi, dan layar sempit tidak lagi terpotong.",
-    "Jarak dan ukuran tampilan kini seragam di semua layar.",
-    "Pratinjau logo dan status keanggotaan memakai placeholder saat memuat.",
-    "Luapan teks di layar sempit dan huruf besar sudah diperbaiki."
+    "Foto dari perangkat lain tidak hilang, dan tampilan daftar lebih rapi.",
+    "Foto yang sempat gagal dikirim dicoba lagi otomatis tanpa membuka ulang aplikasi.",
+    "Foto hasil sinkronisasi tidak lagi terhapus oleh layar laporan yang datanya belum segar.",
+    "Label status ganda di tab Setujui dan jarak kosong di Manajemen Data sudah dirapikan."
   ],
-  "publishedAt": "2026-12-18T07:32:52+00:00"
+  "publishedAt": "2026-12-18T09:42:33+00:00"
 }
