@@ -1,13 +1,12 @@
 {
-  "version": "0.132.6",
-  "build": 366,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.6-arm64-release.apk",
-  "sha256": "b02eedb72e4413904c30d91d02cc09358612e4ca7de92230f17dda2eb1be3916",
+  "version": "0.132.7",
+  "build": 367,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.7-arm64-release.apk",
+  "sha256": "12bcb8311b8b16164c07673502dd4db13dfdc7614a3122993a4773b8d002ce2f",
   "size": 43671470,
   "notes": [
-    "Peringatan yang menghalangi cetak ulang laporan sudah dihapus.",
-    "Dialog peringatan tidak lagi muncul saat membuka laporan disetujui yang belum memuat surat SKP.",
-    "Isi dokumen yang dicetak tidak berubah."
+    "Kolom Hitung Hari kini tampil lebih awal di tabel Riksa Ulang Terdekat.",
+    "Kolom Hitung Hari berdiri sebelum Nama Perusahaan Pemilik."
   ],
-  "publishedAt": "2026-12-18T10:18:40+00:00"
+  "publishedAt": "2026-12-18T12:42:08+00:00"
 }
