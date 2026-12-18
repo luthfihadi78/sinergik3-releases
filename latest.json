@@ -1,14 +1,14 @@
 {
-  "version": "0.132.3",
-  "build": 363,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.3-arm64-release.apk",
-  "sha256": "c14590e051172eb1a5db8025c1249f2beeceae5a9bc41ee119a6f9a2674256f6",
-  "size": 43737002,
+  "version": "0.132.4",
+  "build": 364,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.4-arm64-release.apk",
+  "sha256": "61da126b4325c563de593c3d000f38a3c189047ea7750cbd8c059b49c0ee6ae7",
+  "size": 43671470,
   "notes": [
-    "Status di kartu Menunggu Review kini mendatar dengan garis alur, dan tahap yang sedang dikerjakan berkedip.",
-    "Lima tahap status berdiri sejajar dengan garis penghubung di antaranya.",
-    "Cakram tahap yang sedang berjalan berkedip agar mudah terlihat.",
-    "Judul Ringkasan dan Menunggu Review dihapus sehingga ruang Beranda lebih lapang."
+    "Tampilan antarmuka lebih rapi, dan layar sempit tidak lagi terpotong.",
+    "Jarak dan ukuran tampilan kini seragam di semua layar.",
+    "Pratinjau logo dan status keanggotaan memakai placeholder saat memuat.",
+    "Luapan teks di layar sempit dan huruf besar sudah diperbaiki."
   ],
-  "publishedAt": "2026-12-17T23:48:34+00:00"
+  "publishedAt": "2026-12-18T07:32:52+00:00"
 }
