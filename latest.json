@@ -1,14 +1,13 @@
 {
-  "version": "0.132.5",
-  "build": 365,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.5-arm64-release.apk",
-  "sha256": "5d8ea21bf74e6480a0320ea06957c2b16dd18f0b6522d4ea55e6c5bf8408771b",
+  "version": "0.132.6",
+  "build": 366,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.6-arm64-release.apk",
+  "sha256": "b02eedb72e4413904c30d91d02cc09358612e4ca7de92230f17dda2eb1be3916",
   "size": 43671470,
   "notes": [
-    "Foto dari perangkat lain tidak hilang, dan tampilan daftar lebih rapi.",
-    "Foto yang sempat gagal dikirim dicoba lagi otomatis tanpa membuka ulang aplikasi.",
-    "Foto hasil sinkronisasi tidak lagi terhapus oleh layar laporan yang datanya belum segar.",
-    "Label status ganda di tab Setujui dan jarak kosong di Manajemen Data sudah dirapikan."
+    "Peringatan yang menghalangi cetak ulang laporan sudah dihapus.",
+    "Dialog peringatan tidak lagi muncul saat membuka laporan disetujui yang belum memuat surat SKP.",
+    "Isi dokumen yang dicetak tidak berubah."
   ],
-  "publishedAt": "2026-12-18T09:42:33+00:00"
+  "publishedAt": "2026-12-18T10:18:40+00:00"
 }
