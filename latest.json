@@ -1,13 +1,13 @@
 {
-  "version": "0.134.0",
-  "build": 371,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.134.0-arm64-release.apk",
-  "sha256": "d899e5384d534396b8b871c48a45baab2e719894ffee7f4fe88d4afdd69b6abf",
+  "version": "0.134.1",
+  "build": 372,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.134.1-arm64-release.apk",
+  "sha256": "913800e465e6d78b274fdebcea73d37b193fd0fb54851b07fd905284df10e903",
   "size": 43671358,
   "notes": [
-    "Grafik Komparasi PJK3 menampilkan jumlah perusahaan pemilik dan beranimasi.",
-    "Tiap PJK3 menampilkan jumlah perusahaan pemilik per jenis pemeriksaan untuk LHPP setelah terkirim.",
-    "Batang grafik tumbuh beranimasi dan menyegarkan diri setiap 10 detik."
+    "Label grafik Komparasi PJK3 lebih ringkas dan keterangan panjang dihapus.",
+    "Label di bawah batang menjadi P, B, U, K beserta Total LHPP PJK3.",
+    "Keterangan panjang di bawah judul grafik dihapus."
   ],
-  "publishedAt": "2026-12-19T04:48:48+00:00"
+  "publishedAt": "2026-12-19T10:23:32+00:00"
 }
