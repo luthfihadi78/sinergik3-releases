@@ -1,13 +1,13 @@
 {
-  "version": "0.132.9",
-  "build": 369,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.132.9-arm64-release.apk",
-  "sha256": "6c2c2ce4237643bf6e0f783ec42100c61b51094b847085fd6bfe4af764f84e88",
+  "version": "0.133.0",
+  "build": 370,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.133.0-arm64-release.apk",
+  "sha256": "b2014e25ef354203fea8369172c7971ef4b6585e3e7e83108a3805bb5efd63f7",
   "size": 43671358,
   "notes": [
-    "Grafik Komparasi PJK3 bisa disaring per jenis pemeriksaan dan rentang waktu.",
-    "Grafik Komparasi PJK3 kini punya saringan jenis pemeriksaan: Pertama, Berkala, Khusus, dan Ulang.",
-    "Rentang waktu bisa dipilih lewat dropdown (1/3/6 bulan, 1 tahun) atau pemilih rentang tanggal."
+    "Grafik Komparasi PJK3 menampilkan semua jenis pemeriksaan sekaligus.",
+    "Jenis pemeriksaan tidak lagi berupa saringan, melainkan batang tersendiri di grafik: Pertama, Berkala, Khusus, dan Ulang.",
+    "Pilihan rentang waktu dan tombol tanggal kini sejajar dengan judul grafik, rata kanan."
   ],
-  "publishedAt": "2026-12-18T22:57:53+00:00"
+  "publishedAt": "2026-12-19T00:32:40+00:00"
 }
