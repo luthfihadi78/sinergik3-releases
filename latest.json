@@ -1,13 +1,13 @@
 {
-  "version": "0.134.1",
-  "build": 372,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.134.1-arm64-release.apk",
-  "sha256": "913800e465e6d78b274fdebcea73d37b193fd0fb54851b07fd905284df10e903",
-  "size": 43671358,
+  "version": "0.135.0",
+  "build": 373,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.135.0-arm64-release.apk",
+  "sha256": "c5da20ac636daefa70957f9e341de9970be01841d9b973df115d7602721b2a35",
+  "size": 41705358,
   "notes": [
-    "Label grafik Komparasi PJK3 lebih ringkas dan keterangan panjang dihapus.",
-    "Label di bawah batang menjadi P, B, U, K beserta Total LHPP PJK3.",
-    "Keterangan panjang di bawah judul grafik dihapus."
+    "Nama Personel bisa diubah langsung dan grafik Beranda mengikuti daftar laporan.",
+    "Satu kolom Nama Personel mengubah nama di LHPP dan Surat Permohonan.",
+    "Grafik Komparasi PJK3 memakai filter dan data yang sama dengan Daftar Laporan."
   ],
-  "publishedAt": "2026-12-19T10:23:32+00:00"
+  "publishedAt": "2026-12-19T23:32:31+00:00"
 }
