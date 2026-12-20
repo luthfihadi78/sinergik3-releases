@@ -1,13 +1,14 @@
 {
-  "version": "0.137.0",
-  "build": 376,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.0-arm64-release.apk",
-  "sha256": "42f774e0309582bb9503e14bfaaa689fd7b411487454993a2f9b4c3869aa909b",
-  "size": 42626394,
+  "version": "0.137.1",
+  "build": 377,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.1-arm64-release.apk",
+  "sha256": "41c02594c66ab235ce6a5178dcd4b1ddf39e0d06795e93e1fb09c9cd504791a6",
+  "size": 41820814,
   "notes": [
-    "Kamera bergetar saat memotret dan tampilan formulir lebih lega.",
-    "Kamera memberi getaran saat foto diambil dan saat mengetuk fokus.",
-    "Strip halaman dan tombol Kembali/Lanjutkan lebih ringkas saat mengisi laporan."
+    "Laporan yang terhapus dipulihkan dan label grafik Beranda diperbarui.",
+    "Laporan yang terhapus pada pembaruan sebelumnya dipulihkan lewat Sinkronisasi Data.",
+    "Pembersihan otomatis laporan dihentikan agar laporan tidak terhapus lagi.",
+    "Label Total pada grafik Komparasi PJK3 diganti menjadi Jumlah Klien."
   ],
-  "publishedAt": "2026-12-20T10:33:22+00:00"
+  "publishedAt": "2026-12-20T13:41:01+00:00"
 }
