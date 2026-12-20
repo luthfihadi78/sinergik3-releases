@@ -1,14 +1,13 @@
 {
-  "version": "0.137.1",
-  "build": 377,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.1-arm64-release.apk",
-  "sha256": "41c02594c66ab235ce6a5178dcd4b1ddf39e0d06795e93e1fb09c9cd504791a6",
-  "size": 41820814,
+  "version": "0.137.2",
+  "build": 378,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.2-arm64-release.apk",
+  "sha256": "9d04f4a6d8f0f5d0a7e7429ac42d18f1fcb1dc205f72ce164bb25757e5823c24",
+  "size": 42626394,
   "notes": [
-    "Laporan yang terhapus dipulihkan dan label grafik Beranda diperbarui.",
-    "Laporan yang terhapus pada pembaruan sebelumnya dipulihkan lewat Sinkronisasi Data.",
-    "Pembersihan otomatis laporan dihentikan agar laporan tidak terhapus lagi.",
-    "Label Total pada grafik Komparasi PJK3 diganti menjadi Jumlah Klien."
+    "Strip halaman dan tombol wizard dibuat lebih minimalist.",
+    "Tab halaman lebih tipis tanpa bingkai tebal, ikon lebih kecil.",
+    "Tombol Kembali/Lanjutkan lebih ramping sehingga formulir lebih luas."
   ],
-  "publishedAt": "2026-12-20T13:41:01+00:00"
+  "publishedAt": "2026-12-20T15:35:53+00:00"
 }
