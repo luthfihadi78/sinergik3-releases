@@ -1,13 +1,15 @@
 {
-  "version": "0.137.3",
-  "build": 379,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.3-arm64-release.apk",
-  "sha256": "9948aa1d83fd9b8f0bfa74ea2344cf9d46b6d082093d5cb24a2122dedcc5b6a5",
-  "size": 42626390,
+  "version": "0.137.4",
+  "build": 380,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.4-arm64-release.apk",
+  "sha256": "cd5b1e0913a313c758d13ccbbf57c5f08de53d1d565ced8ac502fa41cbf9470f",
+  "size": 42691930,
   "notes": [
-    "Urutan dan jumlah klien pada grafik Komparasi PJK3 diperbaiki.",
-    "Urutan label di bawah batang menjadi P, B, K, U.",
-    "Jumlah Klien kini menghitung perusahaan pemilik unik, bukan jumlah laporan."
+    "Foto laporan diunggah otomatis dengan antrean yang tahan offline.",
+    "Foto langsung masuk antrean unggah dan dicoba ulang otomatis saat internet kembali.",
+    "Status unggah tiap foto dan ringkasan foto tertunda tampil di Dokumentasi.",
+    "Foto lama yang belum terunggah ikut diunggah otomatis saat aplikasi dibuka.",
+    "Persetujuan dan pengiriman laporan memberi peringatan bila masih ada foto tertunda."
   ],
-  "publishedAt": "2026-12-21T03:06:23+00:00"
+  "publishedAt": "2026-12-21T05:07:22+00:00"
 }
