@@ -1,15 +1,14 @@
 {
-  "version": "0.137.4",
-  "build": 380,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.137.4-arm64-release.apk",
-  "sha256": "cd5b1e0913a313c758d13ccbbf57c5f08de53d1d565ced8ac502fa41cbf9470f",
-  "size": 42691930,
+  "version": "0.138.0",
+  "build": 381,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.138.0-arm64-release.apk",
+  "sha256": "70e8bc51320daf181dac18f96db14899d92c3b01bf3471727222d859340e0531",
+  "size": 42092543,
   "notes": [
-    "Foto laporan diunggah otomatis dengan antrean yang tahan offline.",
-    "Foto langsung masuk antrean unggah dan dicoba ulang otomatis saat internet kembali.",
-    "Status unggah tiap foto dan ringkasan foto tertunda tampil di Dokumentasi.",
-    "Foto lama yang belum terunggah ikut diunggah otomatis saat aplikasi dibuka.",
-    "Persetujuan dan pengiriman laporan memberi peringatan bila masih ada foto tertunda."
+    "Foto laporan tetap terunggah otomatis walau aplikasi ditutup.",
+    "Foto tertunda tetap diunggah di latar belakang walau aplikasi ditutup.",
+    "Progres unggah tampil di notifikasi dan dilanjutkan setelah HP menyala lagi.",
+    "Pembaruan aplikasi bisa ditunda dengan Nanti tanpa mengunci layar login."
   ],
-  "publishedAt": "2026-12-21T05:07:22+00:00"
+  "publishedAt": "2026-12-22T03:38:57+00:00"
 }
