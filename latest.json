@@ -1,14 +1,14 @@
 {
-  "version": "0.139.2",
-  "build": 384,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.139.2-arm64-release.apk",
-  "sha256": "266c45e5defab718ee11c45732da457b9eddc18c13d0d0c5bdfb5e7ca6ffbcc5",
+  "version": "0.139.3",
+  "build": 385,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.139.3-arm64-release.apk",
+  "sha256": "7e8227f4bd45ec9541168e074d049167d10410a641f52f186bb253763c401985",
   "size": 42963915,
   "notes": [
-    "Aplikasi tidak lagi tersendat saat rekonsiliasi foto berjalan.",
-    "Pemeriksaan foto laporan otomatis kini berjalan satu per satu dan tidak menumpuk di latar.",
-    "Antrean unggah foto dibaca dari memori sehingga layar tetap responsif saat arsip besar dirapikan.",
-    "Penjadwal unggah latar tidak dipanggil berulang kali untuk perubahan yang berdekatan."
+    "Laporan berfoto tidak lagi macet dan angka grafik PJK3 kini cocok.",
+    "Layar tidak lagi macet saat mengisi atau menyimpan laporan yang banyak fotonya.",
+    "Angka P, B, K, U di grafik Komparasi PJK3 kini sama dengan baloknya.",
+    "Isian dan foto baru tidak lagi hilang, dan kamera menyala lagi sesudah aplikasi ditinggalkan."
   ],
-  "publishedAt": "2026-12-22T14:36:22+00:00"
+  "publishedAt": "2026-12-22T23:15:45+00:00"
 }
