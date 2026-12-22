@@ -1,14 +1,14 @@
 {
-  "version": "0.138.0",
-  "build": 381,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.138.0-arm64-release.apk",
-  "sha256": "70e8bc51320daf181dac18f96db14899d92c3b01bf3471727222d859340e0531",
-  "size": 42092543,
+  "version": "0.139.0",
+  "build": 382,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.139.0-arm64-release.apk",
+  "sha256": "2849f5d832c25d69b99e06bbf121bca0134099a86b1f7f694595d0e64f196fcc",
+  "size": 42158223,
   "notes": [
-    "Foto laporan tetap terunggah otomatis walau aplikasi ditutup.",
-    "Foto tertunda tetap diunggah di latar belakang walau aplikasi ditutup.",
-    "Progres unggah tampil di notifikasi dan dilanjutkan setelah HP menyala lagi.",
-    "Pembaruan aplikasi bisa ditunda dengan Nanti tanpa mengunci layar login."
+    "Halaman SKP tidak macet dan status foto laporan bisa dipantau.",
+    "Halaman SKP Perusahaan Jasa K3 tidak lagi membeku saat data banyak.",
+    "Tombol Status Foto Laporan menampilkan foto yang belum terunggah.",
+    "Foto laporan yang belum terkirim dirapikan otomatis saat internet kembali."
   ],
-  "publishedAt": "2026-12-22T03:38:57+00:00"
+  "publishedAt": "2026-12-22T07:35:29+00:00"
 }
