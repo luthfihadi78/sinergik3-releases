@@ -1,14 +1,13 @@
 {
-  "version": "0.140.0",
-  "build": 386,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.140.0-arm64-release.apk",
-  "sha256": "0d6a6530849b1d4a0ef58dc67aba3bd81edc09180659f6fe3de74df120ed2c36",
-  "size": 42404687,
+  "version": "0.141.0",
+  "build": 387,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.141.0-arm64-release.apk",
+  "sha256": "ef311d07a0c2ece60ff33fbf9feb03aa2928a0393aec7e8c6bb92501252daaa8",
+  "size": 42404691,
   "notes": [
-    "Checklist Riksa Ulang Terdekat dan kolom Petugas di Excel kini tersedia.",
-    "Tabel Riksa Ulang Terdekat di Beranda punya kolom Checklist; baris yang dicentang langsung hilang dan tetap tersembunyi.",
-    "Ekspor Excel Daftar Laporan memuat kolom Petugas yang membuat laporan.",
-    "Foto dan aset kini disimpan di Firebase Storage dengan cadangan R2 selama masa transisi."
+    "Reset server 23 Desember: aplikasi mulai dari nol.",
+    "Laporan, foto, dan antrean unggah lokal dihapus sekali saat aplikasi dibuka pertama kali.",
+    "Aturan server menolak laporan dan nisan yang lahir sebelum waktu reset."
   ],
-  "publishedAt": "2026-12-23T03:30:36+00:00"
+  "publishedAt": "2026-12-23T09:45:56+00:00"
 }
