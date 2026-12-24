@@ -1,14 +1,13 @@
 {
-  "version": "0.147.3",
-  "build": 397,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.3-arm64-release.apk",
-  "sha256": "a7b29cf4a2a679fd0209b8e1836a560b8ef334481f1c148cfde9c5673bdc919c",
-  "size": 42175023,
+  "version": "0.147.4",
+  "build": 398,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.4-arm64-release.apk",
+  "sha256": "c2af8bc26b2dd4fd3a750e7119a217827739ab32f02547a812eeaf3eafc37985",
+  "size": 42175027,
   "notes": [
-    "Formulir Tambah Pengguna lebih rapi, tanpa No. SKP, dan Admin tidak ditawari ke Administrasi.",
-    "Pilihan peran tersusun dua kolom sehingga labelnya tidak lagi terpotong.",
-    "Administrasi tidak lagi ditawari peran Admin saat menambah pengguna.",
-    "Isian No. SKP Ahli K3 dihapus dari formulir Tambah Pengguna; SKP tetap dikelola dari lembar SKP."
+    "Tambah Personel kini satu formulir lengkap, dan akun Administrator Sistem disembunyikan dari tab Personel.",
+    "Pilihan peran pegawai ada di lembar Tambah Personel, tidak lagi lewat dialog terpisah.",
+    "Akun Administrator Sistem tidak tampil di daftar Personel."
   ],
-  "publishedAt": "2026-12-24T19:16:47+00:00"
+  "publishedAt": "2026-12-24T21:55:49+00:00"
 }
