@@ -1,12 +1,14 @@
 {
-  "version": "0.147.2",
-  "build": 396,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.2-arm64-release.apk",
-  "sha256": "3ff46f04ef5f39e3ce0b1fca0c85e6fc65f6eed392e4f675102e6679301fd404",
-  "size": 42240563,
+  "version": "0.147.3",
+  "build": 397,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.3-arm64-release.apk",
+  "sha256": "a7b29cf4a2a679fd0209b8e1836a560b8ef334481f1c148cfde9c5673bdc919c",
+  "size": 42175023,
   "notes": [
-    "Sinkronisasi data menyala kembali setelah masuk dengan sidik jari.",
-    "Masuk dengan sidik jari sesudah logout menyalakan lagi sinkronisasi data, jadi Beranda dan laporan tidak kosong lagi."
+    "Formulir Tambah Pengguna lebih rapi, tanpa No. SKP, dan Admin tidak ditawari ke Administrasi.",
+    "Pilihan peran tersusun dua kolom sehingga labelnya tidak lagi terpotong.",
+    "Administrasi tidak lagi ditawari peran Admin saat menambah pengguna.",
+    "Isian No. SKP Ahli K3 dihapus dari formulir Tambah Pengguna; SKP tetap dikelola dari lembar SKP."
   ],
-  "publishedAt": "2026-12-24T18:09:59+00:00"
+  "publishedAt": "2026-12-24T19:16:47+00:00"
 }
