@@ -1,13 +1,12 @@
 {
-  "version": "0.147.1",
-  "build": 395,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.1-arm64-release.apk",
-  "sha256": "e77424f5586e71f0ff9ef649a5c7ad28f560fbfd24237028b75d64549aba5943",
-  "size": 42240559,
+  "version": "0.147.2",
+  "build": 396,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.2-arm64-release.apk",
+  "sha256": "3ff46f04ef5f39e3ce0b1fca0c85e6fc65f6eed392e4f675102e6679301fd404",
+  "size": 42240563,
   "notes": [
-    "Personel tanpa email benar-benar terhapus dari aplikasi dan tidak kembali saat sinkronisasi.",
-    "Nisan penghapusan akun ikut tersinkron ke semua HP, jadi HP lama tidak lagi mendorong akun terhapus kembali ke server.",
-    "Akun uji dan personel tanpa email dibersihkan otomatis saat aplikasi dibuka."
+    "Sinkronisasi data menyala kembali setelah masuk dengan sidik jari.",
+    "Masuk dengan sidik jari sesudah logout menyalakan lagi sinkronisasi data, jadi Beranda dan laporan tidak kosong lagi."
   ],
-  "publishedAt": "2026-12-24T13:34:06+00:00"
+  "publishedAt": "2026-12-24T18:09:59+00:00"
 }
