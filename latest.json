@@ -1,14 +1,13 @@
 {
-  "version": "0.144.0",
-  "build": 390,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.144.0-arm64-release.apk",
-  "sha256": "037427d950e75014cf4a1120a61315685cd25ecaa4d6bf8109d4fe647b5b1365",
-  "size": 42175023,
+  "version": "0.144.1",
+  "build": 391,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.144.1-arm64-release.apk",
+  "sha256": "e7ce29ff829a49cce0dd06aa8f8e785a7fb9228198843320cd52f0fb14a945f3",
+  "size": 42175019,
   "notes": [
-    "Pendaftaran perangkat dan Kode HP dihapus; login Google dan sidik jari tetap jalan.",
-    "Tidak ada lagi Kode HP, batas satu HP, atau permintaan perangkat.",
-    "Login Google tetap berfungsi, lalu sidik jari bisa membuka sesi termasuk saat luring.",
-    "Sakelar sidik jari tersedia di Pengaturan; logout memutus akun lama."
+    "Login Google cukup sekali; berikutnya dan sesudah logout cukup sidik jari.",
+    "Logout tidak lagi menghapus kaitan sidik jari di HP ini.",
+    "Layar masuk menawarkan sidik jari lebih dulu; Google hanya untuk ganti akun."
   ],
-  "publishedAt": "2026-12-24T00:52:49+00:00"
+  "publishedAt": "2026-12-24T01:15:22+00:00"
 }
