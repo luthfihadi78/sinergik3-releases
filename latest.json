@@ -1,14 +1,13 @@
 {
-  "version": "0.147.0",
-  "build": 394,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.0-arm64-release.apk",
-  "sha256": "f73d17cbfa7de181c70d98edfac4d5ae4630c02c8530146aff1f81cd309374e3",
-  "size": 42240563,
+  "version": "0.147.1",
+  "build": 395,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.1-arm64-release.apk",
+  "sha256": "e77424f5586e71f0ff9ef649a5c7ad28f560fbfd24237028b75d64549aba5943",
+  "size": 42240559,
   "notes": [
-    "Semua Personel wajib punya email yang sah dan unik, di aplikasi maupun server.",
-    "Email wajib, berformat benar, dan tidak boleh ganda saat tambah atau ubah Personel.",
-    "Personel tanpa email dihapus beserta akunnya dan tidak muncul lagi dari sinkronisasi HP lama.",
-    "Server menolak data Personel tanpa email atau dengan format salah lewat aturan Firestore dan fungsi sinkronisasi."
+    "Personel tanpa email benar-benar terhapus dari aplikasi dan tidak kembali saat sinkronisasi.",
+    "Nisan penghapusan akun ikut tersinkron ke semua HP, jadi HP lama tidak lagi mendorong akun terhapus kembali ke server.",
+    "Akun uji dan personel tanpa email dibersihkan otomatis saat aplikasi dibuka."
   ],
-  "publishedAt": "2026-12-24T12:19:54+00:00"
+  "publishedAt": "2026-12-24T13:34:06+00:00"
 }
