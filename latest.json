@@ -1,14 +1,14 @@
 {
-  "version": "0.147.6",
-  "build": 400,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.147.6-arm64-release.apk",
-  "sha256": "9d1d645b03f837950e5fdb433930757d8a55b8d63551c277a7fc1697526abfaa",
-  "size": 42175023,
+  "version": "0.148.0",
+  "build": 401,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.148.0-arm64-release.apk",
+  "sha256": "0d2d8afdc3afb8eb6299bc676113b0b6d23b5b2ca7efd77b371f0773df9ce64d",
+  "size": 42175027,
   "notes": [
-    "Keamanan dan keandalan naik: persetujuan lewat server, cadangan wajib sandi, dan sinkronisasi lebih aman.",
-    "Setujui dan Minta Revisi diproses server, bukan ditulis langsung dari perangkat.",
-    "Cadangan wajib kata sandi minimal 8 karakter dan dipulihkan dengan verifikasi.",
-    "Aturan server menutup pendaftaran perangkat lama dan menjaga jejak audit tetap utuh."
+    "Profil, Pengaturan, Tanda Tangan, dan Sinkronisasi Data kini lebih rapi dan konsisten.",
+    "Profil dan Pengaturan kini satu halaman, dengan tombol Keluar untuk semua peran.",
+    "Buat Laporan hanya muncul bila izin menunya ada, dan Status Sinkronisasi Data tidak langsung mengunggah foto.",
+    "Tanda Tangan Saya dipisah dari Tanda Tangan Personel."
   ],
-  "publishedAt": "2026-12-26T05:53:48+00:00"
+  "publishedAt": "2026-12-26T22:20:25+00:00"
 }
