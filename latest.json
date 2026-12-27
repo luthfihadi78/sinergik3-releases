@@ -1,14 +1,14 @@
 {
-  "version": "0.149.0",
-  "build": 402,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.149.0-arm64-release.apk",
-  "sha256": "dae991d0cbef11d00b81fa24bb2c699f62466e87a1ae7f4e5a67bcb819a06129",
-  "size": 43045791,
+  "version": "0.150.0",
+  "build": 403,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.0-arm64-release.apk",
+  "sha256": "937d79abba2cd8be3cb37deafa6409dda7c24582995bc422f50ea71265b4313c",
+  "size": 43045787,
   "notes": [
-    "Laporan berstatus Terkirim kini pasti sudah sampai, dan SKP yang diperpanjang langsung berlaku.",
-    "Laporan yang tertahan kembali ke Draf dan disebut di Beranda; buka lalu kirim ulang.",
-    "Nomor, tanggal, dan surat SKP yang diperbarui tidak lagi kembali ke data lama.",
-    "Surat SKP, tanda tangan, dan stempel kini tersalin ke semua HP."
+    "Foto yang belum terkirim kini disebut sebabnya dan apa yang perlu dilakukan.",
+    "Beranda hanya memberi tahu soal foto bila ada yang perlu dikerjakan.",
+    "Foto dari HP ini tetap dikirim walau foto dari HP lain gagal dibuka.",
+    "Berkas yang bukan gambar langsung ditolak saat dipilih."
   ],
-  "publishedAt": "2026-12-27T06:20:05+00:00"
+  "publishedAt": "2026-12-27T15:14:14+00:00"
 }
