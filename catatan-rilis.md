@@ -1,12 +1,10 @@
-SINERGI K3 0.99.39 (build 248)
+# SINERGI K3 — Rilis 0.139.3 (build 385)
 
-Status laporan dan tombol Word kini menempel di kanan tabel Daftar Laporan
-maupun tab Setujui. Sebelumnya keduanya melayang di tengah baris, dan pada
-laporan yang belum bernomor — Draf — posisi itu membuat barisnya terbaca
-seperti tabel yang belum selesai.
+APK terbaru di kanal ini: `SINERGI-K3-v0.139.3-arm64-release.apk`
 
-Tidak ada perubahan pada nomor registrasi, template formulir, maupun laporan
-yang sudah tersimpan. Data laporan di perangkat tidak tersentuh oleh
-pembaruan ini.
+## Catatan perilisan
+- Layar tidak lagi macet saat mengisi atau menyimpan laporan yang banyak fotonya.
+- Angka P, B, K, U di grafik Komparasi PJK3 kini sama dengan baloknya.
+- Isian dan foto baru tidak lagi hilang, dan kamera menyala lagi sesudah aplikasi ditinggalkan.
 
-Perbarui lewat menu Pembaruan Aplikasi.
+Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
