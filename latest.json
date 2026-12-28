@@ -1,13 +1,13 @@
 {
-  "version": "0.150.1",
-  "build": 404,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.1-arm64-release.apk",
-  "sha256": "2e8b20c4f6c6e5ff461a7966e46d7248f93133c4e62b570bb55a74b1ca3284b1",
+  "version": "0.150.2",
+  "build": 405,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.2-arm64-release.apk",
+  "sha256": "2ecbfe56e92f149666babfc67c5c64c9006278040d13ebe2ab705f3fedbf9122",
   "size": 42980251,
   "notes": [
-    "Login Google kini hanya membuka akses untuk akun yang terdaftar.",
-    "Akun Google yang tidak terdaftar tidak dapat membaca atau menulis data.",
-    "Data awan lama sudah dibersihkan dan akun admin disiapkan ulang."
+    "Menu Personel mulai kosong; daftar Ahli K3 bawaan tidak lagi disemai.",
+    "Data Personel tidak muncul kembali setelah Hapus data.",
+    "Data PJK3 tetap tersedia."
   ],
-  "publishedAt": "2026-12-28T08:46:19+00:00"
+  "publishedAt": "2026-12-28T10:50:43+00:00"
 }
