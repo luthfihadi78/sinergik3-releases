@@ -1,14 +1,13 @@
 {
-  "version": "0.150.0",
-  "build": 403,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.0-arm64-release.apk",
-  "sha256": "937d79abba2cd8be3cb37deafa6409dda7c24582995bc422f50ea71265b4313c",
-  "size": 43045787,
+  "version": "0.150.1",
+  "build": 404,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.1-arm64-release.apk",
+  "sha256": "2e8b20c4f6c6e5ff461a7966e46d7248f93133c4e62b570bb55a74b1ca3284b1",
+  "size": 42980251,
   "notes": [
-    "Foto yang belum terkirim kini disebut sebabnya dan apa yang perlu dilakukan.",
-    "Beranda hanya memberi tahu soal foto bila ada yang perlu dikerjakan.",
-    "Foto dari HP ini tetap dikirim walau foto dari HP lain gagal dibuka.",
-    "Berkas yang bukan gambar langsung ditolak saat dipilih."
+    "Login Google kini hanya membuka akses untuk akun yang terdaftar.",
+    "Akun Google yang tidak terdaftar tidak dapat membaca atau menulis data.",
+    "Data awan lama sudah dibersihkan dan akun admin disiapkan ulang."
   ],
-  "publishedAt": "2026-12-27T15:14:14+00:00"
+  "publishedAt": "2026-12-28T08:46:19+00:00"
 }
