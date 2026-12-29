@@ -2,12 +2,12 @@
   "version": "0.150.4",
   "build": 407,
   "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.4-arm64-release.apk",
-  "sha256": "c0d8fddbcdeff9674f7409b1b94d21fa68da12d45ae6f7b80d4c932e44fba726",
+  "sha256": "a43eb6a25c1c82d06076d526692587e7582ca7ff416c7bf1be4180ce859c7f0a",
   "size": 42980251,
   "notes": [
-    "Tombol Hapus dan SKP kini sejajar di layar sempit.",
-    "Hapus dan SKP berdiri sebaris di baris PJK3.",
-    "Tombol Ubah tetap penuh di bawahnya sebagai aksi utama."
+    "Pembaruan build: tidak ada perubahan tampilan maupun alur kerja.",
+    "Isi aplikasi sama dengan 0.150.3; hanya nomor build yang naik.",
+    "Pemeliharaan internal untuk rilis berikutnya."
   ],
-  "publishedAt": "2026-12-29T01:16:02+00:00"
+  "publishedAt": "2026-12-29T03:28:41+00:00"
 }
