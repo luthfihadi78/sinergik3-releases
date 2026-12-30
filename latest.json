@@ -1,13 +1,14 @@
 {
-  "version": "0.150.8",
-  "build": 411,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.150.8-arm64-release.apk",
-  "sha256": "0408658234abb255b5c0fcf72b8f55f6cea516a8678123b4ffc4b8c64fa404f7",
-  "size": 42240639,
+  "version": "0.151.0",
+  "build": 412,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.151.0-arm64-release.apk",
+  "sha256": "3583673228dc61d385f2d6c84ea52e1f0ac2b649ad624759c20f58c317010c00",
+  "size": 42240643,
   "notes": [
-    "Daftar Tanda Tangan Personel kini sama dengan daftar Personel.",
-    "Orang di Tanda Tangan Personel mengikuti akun dan data Ahli K3 di tab Personel.",
-    "Baris semaian PJK3 lama yang tidak ada di Personel tidak lagi muncul."
+    "Daftar Personel dipisah per PJK3 dan tambah personel tidak lagi ganda.",
+    "Tab Personel dikelompokkan menurut perusahaan PJK3.",
+    "Menambah personel dengan akun aplikasi tidak lagi melahirkan baris “belum punya akun” ganda.",
+    "Tanda tangan dan stempel personel tersedia di semua perangkat lewat sinkronisasi."
   ],
-  "publishedAt": "2026-12-30T04:25:58+00:00"
+  "publishedAt": "2026-12-30T08:30:00+00:00"
 }
