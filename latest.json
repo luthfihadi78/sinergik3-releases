@@ -1,14 +1,14 @@
 {
-  "version": "0.151.0",
-  "build": 412,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.151.0-arm64-release.apk",
-  "sha256": "3583673228dc61d385f2d6c84ea52e1f0ac2b649ad624759c20f58c317010c00",
-  "size": 42240643,
+  "version": "0.152.0",
+  "build": 413,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.152.0-arm64-release.apk",
+  "sha256": "8e2645ce8b9ef2c5ec02c9b2b4be1def407600e36eb2353f60a2ff6df2ac3b3d",
+  "size": 42240711,
   "notes": [
-    "Daftar Personel dipisah per PJK3 dan tambah personel tidak lagi ganda.",
-    "Tab Personel dikelompokkan menurut perusahaan PJK3.",
-    "Menambah personel dengan akun aplikasi tidak lagi melahirkan baris “belum punya akun” ganda.",
-    "Tanda tangan dan stempel personel tersedia di semua perangkat lewat sinkronisasi."
+    "Posisi tanda tangan dan stempel dapat diatur per PJK3.",
+    "Tanda tangan personel di Tanda Tangan Personel dipisah per PJK3.",
+    "Posisi tanda tangan dan stempel dapat digeser lalu disimpan untuk tiap personel dan PJK3.",
+    "Dokumen Word memakai posisi yang sama; tanda tangan selalu di atas stempel."
   ],
-  "publishedAt": "2026-12-30T08:30:00+00:00"
+  "publishedAt": "2026-12-30T13:02:19+00:00"
 }
