@@ -1,14 +1,14 @@
 {
-  "version": "0.152.3",
-  "build": 416,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.152.3-arm64-release.apk",
-  "sha256": "d0b75555786278d65365c7a335d0332acac1abc49c932eb652621e39b7ac8408",
-  "size": 42240735,
+  "version": "0.153.0",
+  "build": 417,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.153.0-arm64-release.apk",
+  "sha256": "66e3fa7d91ececf75332dc15f5433adcaf3ac7f40ce2bfc1ce70ecc772e2a271",
+  "size": 42240739,
   "notes": [
-    "Personel baru bernama sama dengan akun pensiun tetap mendapat akun.",
-    "Personel baru dengan nama sama dengan akun pensiun tetap mendapat akun sendiri.",
-    "Personel tanpa akun dapat dibuatkan akun Google dari lembar Personel.",
-    "Baris awan lama yang memakai nama pensiun dapat diperbaiki."
+    "Manajemen Data lebih aman: email login diubah dari data Personel.",
+    "Email Google untuk login diubah lewat Ubah Data Personel dan langsung berlaku.",
+    "Akun yang pernah tercantum di laporan tidak bisa dihapus; nonaktifkan saja.",
+    "Hanya Admin yang dapat menonaktifkan atau menghapus akun."
   ],
-  "publishedAt": "2026-12-31T06:50:22+00:00"
+  "publishedAt": "2026-12-31T16:32:49+00:00"
 }
