@@ -1,14 +1,14 @@
 {
-  "version": "0.152.2",
-  "build": 415,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.152.2-arm64-release.apk",
-  "sha256": "9e5ddc5352336c672cdc5dff270aab69ec4186aa0316b61c7a7e31c9a7319061",
-  "size": 43111395,
+  "version": "0.152.3",
+  "build": 416,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.152.3-arm64-release.apk",
+  "sha256": "d0b75555786278d65365c7a335d0332acac1abc49c932eb652621e39b7ac8408",
+  "size": 42240735,
   "notes": [
-    "Penanggung jawab SKP wajib diisi dan tidak bisa diketik manual di laporan.",
-    "Akun Administrator Sistem tidak pernah muncul di daftar Personel, Tanda Tangan, dan pemilih akun.",
-    "Penanggung jawab SKP perusahaan wajib diisi di Manajemen Data → SKP.",
-    "Penanggung jawab pada formulir laporan terisi otomatis dan tidak bisa diketik."
+    "Personel baru bernama sama dengan akun pensiun tetap mendapat akun.",
+    "Personel baru dengan nama sama dengan akun pensiun tetap mendapat akun sendiri.",
+    "Personel tanpa akun dapat dibuatkan akun Google dari lembar Personel.",
+    "Baris awan lama yang memakai nama pensiun dapat diperbaiki."
   ],
-  "publishedAt": "2026-12-31T03:06:25+00:00"
+  "publishedAt": "2026-12-31T06:50:22+00:00"
 }
