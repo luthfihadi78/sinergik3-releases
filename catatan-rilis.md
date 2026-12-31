@@ -1,8 +1,10 @@
-SINERGI K3 0.150.1 (build 404)
+# SINERGI K3 — Rilis 0.139.3 (build 385)
 
-Login Google kini hanya membuka akses untuk akun yang terdaftar.
+APK terbaru di kanal ini: `SINERGI-K3-v0.139.3-arm64-release.apk`
 
-Akun Google yang tidak terdaftar tidak dapat membaca atau menulis data.
-Data awan lama sudah dibersihkan dan akun admin disiapkan ulang.
+## Catatan perilisan
+- Layar tidak lagi macet saat mengisi atau menyimpan laporan yang banyak fotonya.
+- Angka P, B, K, U di grafik Komparasi PJK3 kini sama dengan baloknya.
+- Isian dan foto baru tidak lagi hilang, dan kamera menyala lagi sesudah aplikasi ditinggalkan.
 
-Perbarui lewat menu Pembaruan Aplikasi.
+Rincian lengkap ada di menu Riwayat Pembaruan aplikasi.
