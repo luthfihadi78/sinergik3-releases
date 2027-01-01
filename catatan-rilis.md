@@ -1,8 +1,9 @@
-SINERGI K3 0.150.1 (build 404)
+SINERGI K3 0.154.1 (build 420)
 
-Login Google kini hanya membuka akses untuk akun yang terdaftar.
+Tampilan aplikasi lebih seragam dan mudah dibaca.
 
-Akun Google yang tidak terdaftar tidak dapat membaca atau menulis data.
-Data awan lama sudah dibersihkan dan akun admin disiapkan ulang.
+- Pesan, tombol, dan jarak di layar masuk, profil, dan Manajemen Data kini seragam.
+- Tampilan tetap rapi di mode gelap, layar kecil, dan huruf besar.
+- Tombol penting lebih mudah disentuh dan istilah di aplikasi lebih konsisten.
 
 Perbarui lewat menu Pembaruan Aplikasi.

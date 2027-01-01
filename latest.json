@@ -1,14 +1,14 @@
 {
-  "version": "0.154.0",
-  "build": 419,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.0-arm64-release.apk",
-  "sha256": "09c6b61e38bd04f41617504a4af11fb1e99b8e39fbda75b7fa9b5191666626ed",
+  "version": "0.154.1",
+  "build": 420,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.1-arm64-release.apk",
+  "sha256": "fb93c59ae97f1f261375b1b81dfb1be660567cd3f0212203257c60a4a5031011",
   "size": 42240739,
   "notes": [
-    "Kunci sidik jari mengikuti waktu terakhir aplikasi dipakai.",
-    "Sidik jari hanya diminta bila aplikasi tidak dipakai 9 jam atau lebih.",
-    "Kurang dari 9 jam aplikasi langsung terbuka tanpa sidik jari.",
-    "Data waktu hilang atau jam perangkat mundur tetap meminta sidik jari."
+    "Tampilan aplikasi lebih seragam dan mudah dibaca.",
+    "Pesan, tombol, dan jarak di layar masuk, profil, dan Manajemen Data kini seragam.",
+    "Tampilan tetap rapi di mode gelap, layar kecil, dan huruf besar.",
+    "Tombol penting lebih mudah disentuh dan istilah di aplikasi lebih konsisten."
   ],
-  "publishedAt": "2027-01-01T01:24:20+00:00"
+  "publishedAt": "2027-01-01T04:14:38+00:00"
 }
