@@ -1,13 +1,13 @@
 {
-  "version": "0.154.4",
-  "build": 424,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.4-arm64-release.apk",
-  "sha256": "d6d573db0b8f6ce60cc58c9e21139e705151ad09cbea14a118aad55aa72a23d5",
+  "version": "0.154.5",
+  "build": 425,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.5-arm64-release.apk",
+  "sha256": "38cc6aff6ba886a3be8e3209c3aa17b43e17864ecbd1a7c59f66d7c2fc53b0f0",
   "size": 42240739,
   "notes": [
-    "Pratinjau posisi tanda tangan tampil dan pesan isian wajib tidak lagi mengganggu.",
-    "Dialog Atur posisi tanda tangan dan stempel kini menampilkan gambar tanda tangan serta stempel.",
-    "Tombol Lanjutkan tidak lagi memunculkan pesan isian wajib; isian yang kosong tetap disorot."
+    "Pratinjau posisi tanda tangan tampil dan daftar personel tidak lagi ganda.",
+    "Dialog Atur posisi tanda tangan dan stempel kini benar-benar menampilkan gambar tanda tangan serta stempel.",
+    "Asprindo Silaban tampil satu baris di Tanda Tangan Personel, mengikuti data Personel."
   ],
-  "publishedAt": "2027-01-01T14:50:52+00:00"
+  "publishedAt": "2027-01-01T15:56:37+00:00"
 }
