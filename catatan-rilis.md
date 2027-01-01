@@ -1,9 +1,8 @@
-SINERGI K3 0.154.3 (build 423)
+SINERGI K3 0.154.4 (build 424)
 
-Tombol pilihan pemeriksaan visual lebih ringkas.
+Pratinjau posisi tanda tangan tampil dan pesan isian wajib tidak lagi mengganggu.
 
-- Ukuran tombol pilihan kini lebih kecil sehingga kartu lebih ringkas.
-- Area ketuk tombol tetap 48 dp agar mudah disentuh.
-- Tampilan tetap rapi di layar kecil, mode gelap, dan huruf besar.
+- Dialog Atur posisi tanda tangan dan stempel kini menampilkan gambar tanda tangan serta stempel.
+- Tombol Lanjutkan tidak lagi memunculkan pesan isian wajib; isian yang kosong tetap disorot.
 
 Perbarui lewat menu Pembaruan Aplikasi.

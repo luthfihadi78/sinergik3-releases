@@ -1,14 +1,13 @@
 {
-  "version": "0.154.3",
-  "build": 423,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.3-arm64-release.apk",
-  "sha256": "83bcaf49919ad3f928c4546bed485ef565e861216d0048e7182b1a4d2ad02ad3",
+  "version": "0.154.4",
+  "build": 424,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.4-arm64-release.apk",
+  "sha256": "d6d573db0b8f6ce60cc58c9e21139e705151ad09cbea14a118aad55aa72a23d5",
   "size": 42240739,
   "notes": [
-    "Tombol pilihan pemeriksaan visual lebih ringkas.",
-    "Ukuran tombol pilihan kini lebih kecil sehingga kartu lebih ringkas.",
-    "Area ketuk tombol tetap 48 dp agar mudah disentuh.",
-    "Tampilan tetap rapi di layar kecil, mode gelap, dan huruf besar."
+    "Pratinjau posisi tanda tangan tampil dan pesan isian wajib tidak lagi mengganggu.",
+    "Dialog Atur posisi tanda tangan dan stempel kini menampilkan gambar tanda tangan serta stempel.",
+    "Tombol Lanjutkan tidak lagi memunculkan pesan isian wajib; isian yang kosong tetap disorot."
   ],
-  "publishedAt": "2027-01-01T13:37:38+00:00"
+  "publishedAt": "2027-01-01T14:50:52+00:00"
 }
