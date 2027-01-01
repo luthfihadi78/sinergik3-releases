@@ -1,9 +1,9 @@
-SINERGI K3 0.154.1 (build 420)
+SINERGI K3 0.154.2 (build 421)
 
-Tampilan aplikasi lebih seragam dan mudah dibaca.
+Pilihan pemeriksaan visual lebih rapi dan mudah dibaca.
 
-- Pesan, tombol, dan jarak di layar masuk, profil, dan Manajemen Data kini seragam.
-- Tampilan tetap rapi di mode gelap, layar kecil, dan huruf besar.
-- Tombol penting lebih mudah disentuh dan istilah di aplikasi lebih konsisten.
+- Tombol pilihan kini ditumpuk rata kanan di samping nama komponen.
+- Ketentuan yang panjang dipotong dua baris agar tombol pilihan tidak bergeser.
+- Tampilan tetap rapi di layar kecil, mode gelap, dan huruf besar.
 
 Perbarui lewat menu Pembaruan Aplikasi.
