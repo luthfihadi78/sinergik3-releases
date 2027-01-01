@@ -1,14 +1,14 @@
 {
-  "version": "0.154.2",
-  "build": 421,
-  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.2-arm64-release.apk",
-  "sha256": "e6aff12824c67f264b7d2798a0fed0f254b5c100241b66af2e10c4189d587d23",
+  "version": "0.154.3",
+  "build": 423,
+  "apkUrl": "https://raw.githubusercontent.com/luthfihadi78/sinergik3-releases/rilis/SINERGI-K3-v0.154.3-arm64-release.apk",
+  "sha256": "83bcaf49919ad3f928c4546bed485ef565e861216d0048e7182b1a4d2ad02ad3",
   "size": 42240739,
   "notes": [
-    "Pilihan pemeriksaan visual lebih rapi dan mudah dibaca.",
-    "Tombol pilihan kini ditumpuk rata kanan di samping nama komponen.",
-    "Ketentuan yang panjang dipotong dua baris agar tombol pilihan tidak bergeser.",
+    "Tombol pilihan pemeriksaan visual lebih ringkas.",
+    "Ukuran tombol pilihan kini lebih kecil sehingga kartu lebih ringkas.",
+    "Area ketuk tombol tetap 48 dp agar mudah disentuh.",
     "Tampilan tetap rapi di layar kecil, mode gelap, dan huruf besar."
   ],
-  "publishedAt": "2027-01-01T11:39:59+00:00"
+  "publishedAt": "2027-01-01T13:37:38+00:00"
 }
